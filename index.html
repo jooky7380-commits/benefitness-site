@@ -375,6 +375,25 @@ body.zs-lock{overflow:hidden}
 @media (max-width:1000px){.rail{grid-auto-columns:calc((100% - 18px)/2)}#coachGrid.rail{grid-auto-columns:calc((100% - 36px)/3)}}
 @media (max-width:600px){.rail{grid-auto-columns:86%;gap:12px;margin-left:-24px;margin-right:-24px;padding-left:24px;padding-right:24px;scroll-padding-left:24px;cursor:auto}#coachGrid.rail{grid-auto-columns:80%}.rail-btns{display:none}.rail-bar{max-width:none}.rail-hint{display:none}}
 @media (prefers-reduced-motion:reduce){.rail{scroll-behavior:auto}}
+
+/* ===== BN APP: PT 회원 관리 앱 소개 (2026-12-01) ===== */
+.app{background:var(--bg2)}
+.app-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px}
+.app-card{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.app-card img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.app-card .tx{padding:20px 22px 24px}
+.app-card .no{font-size:12px;font-weight:700;color:var(--warm);letter-spacing:.04em}
+.app-card h3{font-size:20px;margin:6px 0 8px}
+.app-card p{font-size:15px;color:var(--ink2);line-height:1.65}
+.app-flow{margin-top:44px;background:var(--card);border-radius:var(--r);padding:28px 30px;box-shadow:var(--shadow)}
+.app-flow>b{display:block;font-size:17px;letter-spacing:-.02em;margin-bottom:18px}
+.app-flow ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:f}
+.app-flow li{counter-increment:f;font-size:14px;color:var(--ink2);line-height:1.55;padding-top:14px;border-top:2px solid var(--line)}
+.app-flow li:before{content:counter(f,decimal-leading-zero);display:block;font-size:12px;font-weight:700;color:var(--warm);margin-bottom:4px}
+.app-flow li strong{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+.app-note{margin-top:14px;font-size:12px;color:var(--ink3);text-align:center}
+@media (max-width:900px){.app-flow ol{grid-template-columns:repeat(2,1fr);row-gap:18px}}
+@media (max-width:600px){.app-grid{margin-top:36px}#appGrid.rail{grid-auto-columns:76%}.app-card .tx{padding:16px 18px 20px}.app-card h3{font-size:18px}.app-card p{font-size:14px}.app-flow{padding:22px 20px;margin-top:32px}.app-flow ol{grid-template-columns:1fr;row-gap:14px}}
 </style>
 </head>
 <body>
@@ -926,6 +945,32 @@ body.zs-lock{overflow:hidden}
   </div>
 </section>
 
+<!-- BN APP (2026-12-01) -->
+<section class="app" id="app">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="label">BN APP · 체계적인 PT 관리</span>
+      <h2>수업이 끝나도,<br>관리는 이어집니다.</h2>
+      <p class="lead">베네피트니스에서 PT를 받으시면, 센터가 직접 만든 회원 앱으로 관리를 받아요. 수업 시간만이 아니라 혼자 운동하는 날과 드시는 것까지, 담당 선생님이 함께 봐요.</p>
+    </div>
+    <div class="app-grid" id="appGrid">
+      <div class="app-card reveal"><img src="img/bn-app-1.jpg?v=1" alt="수업 일지 앱 화면 예시: 오늘 한 운동과 무게, 자세 영상, 선생님 한마디" loading="lazy" width="800" height="1000"><div class="tx"><span class="no">01 · 수업 일지</span><h3>매 수업이 기록으로 남아요</h3><p>오늘 한 운동과 무게, 자세 영상, 선생님 한마디가 날짜별로 쌓여요. 지난 수업도 언제든 다시 볼 수 있어요.</p></div></div>
+      <div class="app-card reveal"><img src="img/bn-app-2.jpg?v=1" alt="개인운동 앱 화면 예시: 수업에서 배운 동작으로 짠 오늘의 운동 체크리스트" loading="lazy" width="800" height="1000"><div class="tx"><span class="no">02 · 개인운동</span><h3>수업 없는 날도 혼자가 아니에요</h3><p>수업에서 배운 동작으로 그날 할 운동을 짜 드려요. 하고 나서 체크하면 선생님이 확인하고, 느낌에 맞춰 다음 운동을 조절해요.</p></div></div>
+      <div class="app-card reveal"><img src="img/bn-app-3.jpg?v=1" alt="식단·체중 앱 화면 예시: 음식 사진 칼로리 분석과 선생님 확인, 공복 체중" loading="lazy" width="800" height="1000"><div class="tx"><span class="no">03 · 식단 · 체중</span><h3>먹는 것까지 함께 봐요</h3><p>음식 사진을 올리면 칼로리를 어림해 드리고, 선생님이 식단을 확인해요. 공복 체중을 남기면 선생님에게 바로 전달돼요.</p></div></div>
+    </div>
+    <div class="app-flow reveal">
+      <b>베네피트니스 PT는 이렇게 관리해요</b>
+      <ol>
+        <li><strong>첫 수업 검사</strong>건강 설문, 혈압, 인바디, 움직임 검사로 지금 몸 상태부터 확인해요.</li>
+        <li><strong>매 수업 일지</strong>운동과 무게, 영상을 남겨 다음 수업이 이어지게 해요.</li>
+        <li><strong>수업 없는 날</strong>개인운동과 식단을 앱으로 챙기고, 선생님이 확인해요.</li>
+        <li><strong>중간 점검</strong>수업이 잘 맞는지 중간에 여쭤보고, 아쉬운 점은 바로 고쳐요.</li>
+      </ol>
+    </div>
+    <p class="app-note">화면은 이해를 돕기 위한 예시예요.</p>
+  </div>
+</section>
+
 <!-- PRICE -->
 <section class="price" id="price">
   <div class="wrap">
@@ -1106,7 +1151,7 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 /* swipe rails (2026-10-22) */
 (function(){
   var ARR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>';
-  [['storyGrid','회원 이야기'],['coachGrid','선생님 소개'],['feelGrid','시작을 미루게 만드는 마음들']].forEach(function(p){
+  [['storyGrid','회원 이야기'],['coachGrid','선생님 소개'],['feelGrid','시작을 미루게 만드는 마음들'],['appGrid','회원 앱으로 하는 관리']].forEach(function(p){
     var g=document.getElementById(p[0]); if(!g) return;
     g.classList.remove('collapsed'); g.classList.add('rail');
     g.setAttribute('tabindex','0'); g.setAttribute('role','region'); g.setAttribute('aria-label',p[1]+', 옆으로 넘겨 보기');
