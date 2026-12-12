@@ -431,6 +431,23 @@ body.zs-lock{overflow:hidden}
 #ptFlow.rail{grid-auto-columns:calc((100% - 42px)/4);gap:14px;cursor:auto}
 @media (max-width:1000px){#ptFlow.rail{grid-auto-columns:calc((100% - 28px)/2.6)}}
 @media (max-width:600px){.app-flow{overflow:hidden}#ptFlow.rail{grid-auto-columns:72%;gap:12px;margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px;scroll-padding-left:20px}}
+
+/* 수업 중 순간들: 하이라이트 영상 (2026-12-12) */
+.ptm{margin-top:44px}
+.ptm-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.ptm-head b{font-size:20px;letter-spacing:-.02em}
+.ptm-head span{font-size:13px;color:var(--ink3)}
+.ptm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+#ptMoments.rail{grid-auto-columns:calc((100% - 54px)/4);gap:18px;cursor:auto}
+.ptm-card{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.ptm-media{position:relative;aspect-ratio:3/4;background:var(--bg2)}
+.ptm-media video{display:block;width:100%;height:100%;object-fit:cover;cursor:pointer}
+.ptm-who{position:absolute;left:12px;top:12px;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.9);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-size:12.5px;font-weight:700;color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.ptm-tx{padding:16px 18px 20px}
+.ptm-tx h3{font-size:17px;margin:0 0 6px;letter-spacing:-.02em}
+.ptm-tx p{font-size:14px;color:var(--ink2);line-height:1.6;margin:0}
+@media (max-width:1000px){#ptMoments.rail{grid-auto-columns:calc((100% - 36px)/2.6)}}
+@media (max-width:600px){.ptm{margin-top:36px}.ptm-head b{font-size:18px}#ptMoments.rail{grid-auto-columns:78%;gap:12px}}
 </style>
 </head>
 <body>
@@ -799,6 +816,16 @@ body.zs-lock{overflow:hidden}
       </ol>
     </div>
     <p class="app-note">앱 화면은 이해를 돕기 위한 예시예요.</p>
+    <div class="ptm reveal">
+      <div class="ptm-head"><b>수업 중엔 이런 순간들이 있어요</b><span>베네피트니스 실제 수업 장면이에요</span></div>
+      <div class="ptm-grid" id="ptMoments">
+        <div class="ptm-card"><div class="ptm-media"><video src="media/pt-fist.mp4?v=1" poster="img/pt-fist.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 황창원 선생님이 스쿼트를 마친 회원님과 주먹 인사를 하고 엄지를 들어 보이는 모습"></video><span class="ptm-who">황창원 선생님</span></div><div class="ptm-tx"><h3>해냈으면 주먹 인사</h3><p>스쿼트를 마친 회원님과 주먹 인사, 엄지 척까지. 작은 성공도 같이 기뻐해요.</p></div></div>
+        <div class="ptm-card"><div class="ptm-media"><video src="media/pt-golf.mp4?v=1" poster="img/pt-golf.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 최하은 선생님이 회원님 뒤에서 골프 스윙 자세를 잡아 주고, 회원님이 스윙을 연습하는 모습"></video><span class="ptm-who">최하은 선생님</span></div><div class="ptm-tx"><h3>골프 스윙도 몸부터 같이</h3><p>뒤에서 어깨와 팔을 잡아 스윙 자세를 맞춰 드리고, 혼자 휘둘러 볼 때까지 옆에서 봐요.</p></div></div>
+        <div class="ptm-card"><div class="ptm-media"><video src="media/pt-stretch2.mp4?v=1" poster="img/pt-stretch2.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 선생님이 매트에 누운 회원님의 다리를 잡아 스트레칭을 도와주는 모습"></video></div><div class="ptm-tx"><h3>혼자 어려운 스트레칭은 함께</h3><p>혼자서는 닿지 않는 곳까지 선생님이 직접 잡아 천천히 늘려 드려요.</p></div></div>
+        <div class="ptm-card"><div class="ptm-media"><video src="media/pt-barbell.mp4?v=1" poster="img/pt-barbell.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 선생님이 무릎을 꿇고 옆에 붙어 회원님의 바벨 동작 자세를 짚어 주는 모습"></video></div><div class="ptm-tx"><h3>처음 하는 동작은 바로 옆에서</h3><p>바벨 동작이 처음이면 선생님이 낮은 자세로 붙어 등과 팔의 위치를 짚어 드려요.</p></div></div>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -1244,7 +1271,7 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 /* swipe rails (2026-10-22) */
 (function(){
   var ARR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>';
-  [['storyGrid','회원 이야기'],['coachGrid','선생님 소개'],['feelGrid','시작을 미루게 만드는 마음들'],['appGrid','회원 앱으로 하는 관리'],['ptFlow','PT 관리 순서']].forEach(function(p){
+  [['storyGrid','회원 이야기'],['coachGrid','선생님 소개'],['feelGrid','시작을 미루게 만드는 마음들'],['appGrid','회원 앱으로 하는 관리'],['ptFlow','PT 관리 순서'],['ptMoments','수업 중 순간들']].forEach(function(p){
     var g=document.getElementById(p[0]); if(!g) return;
     g.classList.remove('collapsed'); g.classList.add('rail');
     g.setAttribute('tabindex','0'); g.setAttribute('role','region'); g.setAttribute('aria-label',p[1]+', 옆으로 넘겨 보기');
@@ -1281,7 +1308,7 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 <script>
 /* PT 관리 영상 카드: 보이면 소리 없이 반복 재생, 벗어나면 멈춤, 누르면 멈춤/재생 */
 (function(){
-  var vs=document.querySelectorAll('#ptFlow video'); if(!vs.length) return;
+  var vs=document.querySelectorAll('#ptFlow video, #ptMoments video'); if(!vs.length) return;
   var still=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   [].forEach.call(vs,function(v){
     v.addEventListener('click',function(){ if(v.paused){ v._user=false; var p=v.play(); p&&p.catch&&p.catch(function(){}); } else { v._user=true; v.pause(); } });
