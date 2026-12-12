@@ -477,13 +477,32 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
 .hire-link b{display:block;font-size:15px}
 .hire-link span{font-size:13px;color:var(--ink2)}
 .hire-link i{font-style:normal;font-size:18px;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;flex:none}
+
+/* 하단 정리 (2026-12-12) */
+.ft-hire{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 30px;padding:20px 22px;border-radius:20px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff!important;transition:background .2s,transform .15s}
+.ft-hire:hover{background:rgba(255,255,255,.11)}.ft-hire:active{transform:scale(.99)}
+.ft-hire small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--warm,#e9a23b);margin-bottom:4px}
+.ft-hire b{display:block;font-size:16px;color:#fff;line-height:1.4}
+.ft-hire em{display:block;font-style:normal;font-size:13px;color:rgba(255,255,255,.6);margin-top:2px}
+.ft-hire i{flex:none;width:40px;height:40px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-style:normal;font-size:18px}
+.ft-area{margin-top:22px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:14px}
+.ft-area summary{cursor:pointer;list-style:none;font-size:13px;color:rgba(255,255,255,.7);display:flex;align-items:center;gap:6px}
+.ft-area summary::-webkit-details-marker{display:none}
+.ft-area summary::after{content:"+";margin-left:auto;font-size:16px;color:rgba(255,255,255,.5)}
+.ft-area[open] summary::after{content:"−"}
+.ft-area-note{margin:12px 0 4px;font-size:12.5px;line-height:1.7;color:rgba(255,255,255,.55)}
+.ft-area details{border-top:1px solid rgba(255,255,255,.08);padding:10px 0}
+.ft-area details summary{font-weight:600;color:rgba(255,255,255,.8);font-size:13px}
+.ft-area details summary::after{content:none}
+.ft-area details p{margin:8px 0 0;font-size:12.5px;line-height:1.7;color:rgba(255,255,255,.55)}
+#gnb a.gnb-hire{color:var(--ink);font-weight:600}
 </style>
 </head>
 <body>
 
 <header id="siteHeader">
   <div class="wrap nav"><a class="logo" href="#top"><i>BN</i>베네피트니스 <small>내포점</small></a><a class="btn ink sm cta" href="https://m.booking.naver.com/booking/6/bizes/563071/items/4032576" target="_blank" rel="noopener">상담 예약</a></div>
-  <nav class="section-nav" aria-label="섹션 바로가기"><div class="wrap"><ul id="gnb"><li><a href="#top" aria-current="location">처음으로</a></li><li><a href="#facility">공간안내</a></li><li><a href="#safety">여성안심</a></li><li><a href="#coaches">선생님</a></li><li><a href="#moments">회원사진</a></li><li><a href="#stories">회원후기</a></li><li><a href="#qna">질문창고</a></li><li><a href="#feel">시작고민</a></li><li><a href="#price">가격상담</a></li><li><a href="#start">시작하기</a></li></ul></div></nav>
+  <nav class="section-nav" aria-label="섹션 바로가기"><div class="wrap"><ul id="gnb"><li><a href="#top" aria-current="location">처음으로</a></li><li><a href="#facility">공간안내</a></li><li><a href="#safety">여성안심</a></li><li><a href="#coaches">선생님</a></li><li><a href="#moments">회원사진</a></li><li><a href="#stories">회원후기</a></li><li><a href="#qna">질문창고</a></li><li><a href="#feel">시작고민</a></li><li><a href="#price">가격상담</a></li><li><a href="recruit.html" class="gnb-hire">인재채용</a></li></ul></div></nav>
 </header>
 
 <!-- HERO -->
@@ -1092,29 +1111,16 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
         <div class="vrow"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>운영 시간</b><span>평일 06:00 – 24:00</span><span>주말·공휴일 10:00 – 19:00 · 연중무휴</span></div></div>
         <div class="vrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b>전화</b><a href="tel:0507-1388-7009">0507-1388-7009</a></div></div>
         <div class="vrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v3h-3v-1H6v1H3z"/><circle cx="7.5" cy="13" r=".8"/><circle cx="16.5" cy="13" r=".8"/></svg><div><b>주차</b><span>지하 1·2층 종일 무료</span></div></div>
-        <div class="vsns">
-          <a href="https://www.instagram.com/benefit_ness2/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9"/></svg>Instagram</a>
-          <a href="https://blog.naver.com/benefit1127/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>센터 블로그</a>
-          <a href="https://blog.naver.com/bbka222/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>대표 블로그</a>
-        </div>
       </div>
     </div>
-    <p class="area-note" style="margin-top:18px;font-size:14px;line-height:1.7;opacity:.75;text-align:center">내포신도시는 예산군과 홍성군에 걸쳐 있어요. <b>내포헬스·내포피티샵</b>을 찾는 내포 주민은 물론, <b>예산헬스·예산피티</b>, <b>홍성헬스·홍성피티</b>를 찾는 분들도 가깝게 오실 수 있습니다.</p>
-<div class="area-faq" style="max-width:720px;margin:22px auto 0;text-align:left"><h3 style="font-size:17px;margin:0 0 10px;text-align:center">내포에서 헬스장·PT를 찾고 계신가요?</h3><details style="border-top:1px solid rgba(0,0,0,.08);padding:10px 2px"><summary style="cursor:pointer;font-weight:700;font-size:15px">내포에서 PT 잘하는 곳을 찾고 있어요. 베네피트니스는 어떤 곳인가요?</summary><p style="margin:8px 0 0;font-size:14px;line-height:1.7;opacity:.85">내포신도시(충남 예산군 삽교읍 청사로192번길 20 에드가프라자 1차 7층)에 있는 헬스장·PT 센터예요. 전직원이 국가자격증을 가진 코치진이 첫 수업에서 건강 설문, 인바디, 움직임 검사(FMS), 체력 평가를 먼저 하고 그 결과에 맞춰 수업을 설계해요. 약 700평을 10개 구획으로 나눈 운동 공간과 무료 주차를 갖췄고, 평일 06:00~24:00, 주말·공휴일 10:00~19:00에 운영해요.</p></details><details style="border-top:1px solid rgba(0,0,0,.08);padding:10px 2px"><summary style="cursor:pointer;font-weight:700;font-size:15px">내포 헬스장 중에 운동이 처음인 사람이 다니기 좋은 곳이 있을까요?</summary><p style="margin:8px 0 0;font-size:14px;line-height:1.7;opacity:.85">베네피트니스는 초보자를 위한 헬스장이에요. 흥미가 생길 만한 적당한 강도에서 시작해 몸이 익숙해지는 만큼 천천히 올려요. 10회는 기구와 운동 이름을 익히는 단계, 20회는 근력과 근지구력을 다지는 단계, 30회는 몸이 본격적으로 달라지는 단계로 진행해요.</p></details><details style="border-top:1px solid rgba(0,0,0,.08);padding:10px 2px"><summary style="cursor:pointer;font-weight:700;font-size:15px">여성 혼자서도 부담 없이 운동할 수 있는 내포 헬스장은요?</summary><p style="margin:8px 0 0;font-size:14px;line-height:1.7;opacity:.85">베네피트니스는 여성안심 헬스장이에요. 통으로 트인 공간이 아니라 10개 구획으로 나뉘어 있어 각자 자리에서 조용히 운동할 수 있고, 스트레칭존도 파티션으로 가려져 있어요.</p></details><details style="border-top:1px solid rgba(0,0,0,.08);padding:10px 2px"><summary style="cursor:pointer;font-weight:700;font-size:15px">허리·어깨·무릎 통증이 있어도 PT를 받을 수 있나요?</summary><p style="margin:8px 0 0;font-size:14px;line-height:1.7;opacity:.85">네. 물리치료사 면허와 병원 근무 이력을 가진 선생님이 통증관리룸에서 원인부터 살펴요. 병원 치료 후 운동 복귀도 함께해요.</p></details><details style="border-top:1px solid rgba(0,0,0,.08);padding:10px 2px"><summary style="cursor:pointer;font-weight:700;font-size:15px">예산이나 홍성에서도 다니기 가까운가요?</summary><p style="margin:8px 0 0;font-size:14px;line-height:1.7;opacity:.85">내포신도시는 예산군과 홍성군에 걸쳐 있어 예산·홍성에서도 가깝게 오실 수 있어요. 에드가프라자 1차 지하 1·2층 주차장을 종일 무료로 쓰실 수 있고, 건물 앞 무료 공영주차장도 있어요.</p></details><details style="border-top:1px solid rgba(0,0,0,.08);padding:10px 2px"><summary style="cursor:pointer;font-weight:700;font-size:15px">가격과 상담 예약은 어떻게 하나요?</summary><p style="margin:8px 0 0;font-size:14px;line-height:1.7;opacity:.85">회원권·PT 가격은 이벤트에 따라 달라져 네이버 플레이스의 최신 가격표로 안내해요. 학생은 회원권 상시 할인이 있고, PT 등록 시 개인락커와 운동복은 무료예요. 상담은 네이버 예약이나 전화 0507-1388-7009로 편하게 신청하세요.</p></details></div>
+
   </div>
 </section>
 
-<!-- CLOSING -->
-<section class="closing" id="start">
-  <div class="wrap reveal">
-    <h2>오늘 여기까지 읽으셨다면,<br>이미 시작하신 거예요.</h2>
-    <p class="lead">문 앞에서 돌아서도 괜찮고, 일일권으로 하루만 써봐도 괜찮아요. 준비가 되는 날, 그때 오세요. 자리는 늘 있어요.</p>
-    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn ink" href="https://m.booking.naver.com/booking/6/bizes/563071/items/4032576" target="_blank" rel="noopener">편하게 상담 예약</a><a class="btn line" href="#top">처음으로</a></div>
-  </div>
-</section>
 
 <footer class="ft">
   <div class="wrap">
+    <a class="ft-hire" href="recruit.html"><span><small>인재채용 · 상시 모집</small><b>베네피트니스와 함께할 선생님을 찾고 있어요</b><em>트레이너 · 인포데스크</em></span><i aria-hidden="true">→</i></a>
     <div class="ft-top">
       <div class="ft-brand"><div class="logo"><i>BN</i>베네피트니스 <small>헬스&amp;PT 내포점</small></div><p>Better you, a healthier life.</p></div>
       <nav class="ft-links" aria-label="바로가기">
@@ -1127,6 +1133,11 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
         <a href="recruit.html">인재채용</a>
       </nav>
     </div>
+    <details class="ft-area">
+      <summary>내포에서 헬스장·PT를 찾고 계신가요?</summary>
+      <p class="ft-area-note">내포신도시는 예산군과 홍성군에 걸쳐 있어요. <b>내포헬스·내포피티샵</b>을 찾는 내포 주민은 물론, <b>예산헬스·예산피티</b>, <b>홍성헬스·홍성피티</b>를 찾는 분들도 가깝게 오실 수 있습니다.</p>
+      <details><summary>내포에서 PT 잘하는 곳을 찾고 있어요. 베네피트니스는 어떤 곳인가요?</summary><p>내포신도시(충남 예산군 삽교읍 청사로192번길 20 에드가프라자 1차 7층)에 있는 헬스장·PT 센터예요. 전직원이 국가자격증을 가진 코치진이 첫 수업에서 건강 설문, 인바디, 움직임 검사(FMS), 체력 평가를 먼저 하고 그 결과에 맞춰 수업을 설계해요. 약 700평을 10개 구획으로 나눈 운동 공간과 무료 주차를 갖췄고, 평일 06:00~24:00, 주말·공휴일 10:00~19:00에 운영해요.</p></details><details><summary>내포 헬스장 중에 운동이 처음인 사람이 다니기 좋은 곳이 있을까요?</summary><p>베네피트니스는 초보자를 위한 헬스장이에요. 흥미가 생길 만한 적당한 강도에서 시작해 몸이 익숙해지는 만큼 천천히 올려요. 10회는 기구와 운동 이름을 익히는 단계, 20회는 근력과 근지구력을 다지는 단계, 30회는 몸이 본격적으로 달라지는 단계로 진행해요.</p></details><details><summary>여성 혼자서도 부담 없이 운동할 수 있는 내포 헬스장은요?</summary><p>베네피트니스는 여성안심 헬스장이에요. 통으로 트인 공간이 아니라 10개 구획으로 나뉘어 있어 각자 자리에서 조용히 운동할 수 있고, 스트레칭존도 파티션으로 가려져 있어요.</p></details><details><summary>허리·어깨·무릎 통증이 있어도 PT를 받을 수 있나요?</summary><p>네. 물리치료사 면허와 병원 근무 이력을 가진 선생님이 통증관리룸에서 원인부터 살펴요. 병원 치료 후 운동 복귀도 함께해요.</p></details><details><summary>예산이나 홍성에서도 다니기 가까운가요?</summary><p>내포신도시는 예산군과 홍성군에 걸쳐 있어 예산·홍성에서도 가깝게 오실 수 있어요. 에드가프라자 1차 지하 1·2층 주차장을 종일 무료로 쓰실 수 있고, 건물 앞 무료 공영주차장도 있어요.</p></details><details><summary>가격과 상담 예약은 어떻게 하나요?</summary><p>회원권·PT 가격은 이벤트에 따라 달라져 네이버 플레이스의 최신 가격표로 안내해요. 학생은 회원권 상시 할인이 있고, PT 등록 시 개인락커와 운동복은 무료예요. 상담은 네이버 예약이나 전화 0507-1388-7009로 편하게 신청하세요.</p></details>
+    </details>
     <div class="ft-meta">
       <span>BENEFIT NESS · 대표 조건웅</span><span>충남 예산군 삽교읍 청사로192번길 20 에드가프라자 1차 7층</span><span>문의 <a href="tel:0507-1388-7009">0507-1388-7009</a></span>
     </div>
@@ -1292,7 +1303,7 @@ function storyLayout(){
   });
 })();
 (function(){
-  var header=document.getElementById('siteHeader'),links=[].slice.call(document.querySelectorAll('#gnb a'));
+  var header=document.getElementById('siteHeader'),links=[].slice.call(document.querySelectorAll('#gnb a[href^="#"]'));
   var sections=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
   var pending=false,activeIndex=-1;
   function update(){
