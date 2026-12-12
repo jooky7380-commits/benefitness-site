@@ -396,6 +396,32 @@ body.zs-lock{overflow:hidden}
 .app-note{margin-top:14px;font-size:12px;color:var(--ink3);text-align:center}
 @media (max-width:900px){.app-flow ol{grid-template-columns:repeat(2,1fr);row-gap:18px}}
 @media (max-width:600px){.app-grid{margin-top:36px}#appGrid.rail{grid-auto-columns:76%}.app-card .tx{padding:16px 18px 20px}.app-card h3{font-size:18px}.app-card p{font-size:14px}.app-flow{padding:22px 20px;margin-top:32px}.app-flow ol{grid-template-columns:1fr;row-gap:14px}}
+
+/* 공간 둘러보기 영상 (2026-12-12) */
+.fac-video{max-width:960px;margin:32px auto 28px}
+.fac-video video{display:block;width:100%;aspect-ratio:16/9;border-radius:20px;background:#111;object-fit:cover;box-shadow:0 10px 30px rgba(29,29,31,.10)}
+.fac-video-cap{margin:10px 0 0;text-align:center;font-size:13px;color:var(--ink3);line-height:1.5}
+/* 첫 방문 안내창: 12월 이벤트 · 밀착피티 (2026-12-12) */
+#evp{position:fixed;inset:0;z-index:95;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(20,18,16,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+#evp[hidden]{display:none}
+.evp-panel{position:relative;width:100%;max-width:400px;max-height:calc(100dvh - 32px);display:flex;flex-direction:column;background:var(--bg);border-radius:22px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.28);animation:evpIn .22s ease-out}
+@keyframes evpIn{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.evp-panel{animation:none}}
+.evp-tabs{display:flex;gap:4px;margin:12px 52px 10px 12px;padding:4px;background:var(--bg2);border-radius:999px}
+.evp-tabs button{flex:1;border:0;background:transparent;padding:8px 6px;border-radius:999px;font:inherit;font-size:13.5px;font-weight:700;color:var(--ink2);cursor:pointer;transition:background .2s,color .2s}
+.evp-tabs button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.evp-x{position:absolute;top:12px;right:12px;width:36px;height:36px;border:0;border-radius:50%;background:var(--bg2);font-size:22px;line-height:1;color:var(--ink2);cursor:pointer}
+.evp-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;flex:1;min-height:0;overscroll-behavior-x:contain}
+.evp-track::-webkit-scrollbar{display:none}
+.evp-slide{flex:0 0 100%;scroll-snap-align:start;margin:0;padding:0 12px;display:flex;flex-direction:column;align-items:center;overflow-y:auto}
+.evp-slide img{display:block;max-width:100%;width:auto;height:auto;max-height:calc(100dvh - 210px);border-radius:14px}
+.evp-cta{display:block;width:100%;margin:10px 0 2px;padding:13px 10px;border-radius:999px;background:var(--ink);color:#fff;text-align:center;font-weight:700;font-size:15px;text-decoration:none}
+.evp-dots{display:flex;justify-content:center;gap:6px;padding:8px 0 0}
+.evp-dots i{width:6px;height:6px;border-radius:50%;background:rgba(29,29,31,.18);transition:width .2s,background .2s}
+.evp-dots i.on{width:16px;border-radius:3px;background:var(--ink)}
+.evp-foot{display:flex;border-top:1px solid var(--line);margin-top:8px}
+.evp-foot button{flex:1;border:0;background:transparent;padding:13px 8px;font:inherit;font-size:14px;color:var(--ink2);cursor:pointer}
+.evp-foot button+button{border-left:1px solid var(--line);color:var(--ink);font-weight:700}
 </style>
 </head>
 <body>
@@ -432,6 +458,11 @@ body.zs-lock{overflow:hidden}
       <span class="label">FACILITY</span>
       <h2>공간이 사람을<br>머물게 합니다.</h2>
 <p class="lead">좋은 운동 습관을 만드는 첫걸음, 베네피트니스에서 시작해 보세요. 시설과 트레이너 소개를 확인하시고, 네이버 예약을 통해 편하게 상담받아 보세요.</p>
+    </div>
+
+    <div class="fac-video reveal">
+      <video id="tourVideo" src="media/tour-720.mp4?v=1" poster="img/tour-poster.jpg?v=1" controls playsinline muted loop preload="none" aria-label="베네피트니스 내포점 공간 둘러보기 영상"></video>
+      <p class="fac-video-cap">1분 만에 둘러보는 베네피트니스 내포점</p>
     </div>
 
     <div class="fac-grid">
@@ -712,9 +743,6 @@ body.zs-lock{overflow:hidden}
     </div>
     <div class="kw reveal">
       <span><b>3,029</b>네이버 리뷰</span><span><b>2,003</b>친절해요</span><span><b>1,867</b>시설이 깔끔해요</span><span><b>1,689</b>기구가 다양해요</span><span><b>1,317</b>공간이 넓어요</span><span><b>688</b>자세를 꼼꼼히 봐주세요</span>
-    </div>
-    <div class="story-filter" id="storyFilter">
-      <button class="on" data-t="all">전체</button><button data-t="김정모">김정모</button><button data-t="최하은">최하은</button><button data-t="한성규">한성규</button><button data-t="황창원">황창원</button><button data-t="박인구">박인구</button>
     </div>
     <div class="story-grid rail" id="storyGrid">
       <div class="story reveal" data-t="김정모"><div class="photo"><img src="img/members/m16.jpg" alt="김정모 선생님과 회원님" loading="lazy" onclick="lb(this.src)" decoding="async"></div><div class="body"><div class="who"><b>김정모 선생님</b><span>어머니와 2:1 · 10회</span></div><div class="flow"><div><span>시작</span>어머니와 함께 한 달간 10회 등록</div><div><span>수업</span>맞춤 설명과 함께 앱에 기구별 수업 내용을 기록</div><div><span>지금</span>PT가 끝난 뒤에도 기록을 보며 혼자 따라 하는 중</div></div><div class="quote">“기구 쓸 때마다 적어주신 걸 보고, 피티 끝나고도 보면서 따라하고 있어요.”</div><div class="tags"><span>선생님 실력이 좋아요</span><span>과도한 권유가 없어요</span></div></div></div>
@@ -1022,6 +1050,56 @@ body.zs-lock{overflow:hidden}
     <div>문의 0507-1388-7009 · <a href="https://m.place.naver.com/place/1461166195/home" target="_blank" rel="noopener">네이버 플레이스</a></div>
   </div>
 </footer>
+
+<div id="evp" role="dialog" aria-modal="true" aria-label="이달의 이벤트 안내" hidden>
+  <div class="evp-panel">
+    <div class="evp-tabs" role="tablist"><button type="button" role="tab" class="on" data-i="0">12월 연말 이벤트</button><button type="button" role="tab" data-i="1">밀착피티</button></div>
+    <button class="evp-x" type="button" aria-label="닫기">×</button>
+    <div class="evp-track" id="evpTrack">
+      <figure class="evp-slide"><img src="img/event-2026-12.jpg?v=1" width="900" height="1272" alt="12월 연말 이벤트. 12개월 원가 72만원에서 이벤트가 46만원, 10개월 원가 63만원에서 이벤트가 42만원, 6개월 원가 45만원에서 이벤트가 36만원. 6개월 이상 등록하면 운동복·락커 50% 할인." decoding="async"><a class="evp-cta" href="https://m.booking.naver.com/booking/6/bizes/563071/items/4032580" target="_blank" rel="noopener">회원권 상담 예약하기</a></figure>
+      <figure class="evp-slide"><img src="img/milchak-pt.jpg?v=1" width="900" height="1350" alt="헬스가 처음이신 분을 위한 밀착피티. 3·6·10·12개월 회원권 가격에 11만원만 추가하면 입문 PT 4회. 정확한 기구 사용법, 맞춤형 영양 컨설팅, 운동 프로그램 설계, 체형별 운동 방법, 부상 위험을 줄이는 자세 교정, 운동 지속 관리." loading="lazy" decoding="async"><a class="evp-cta" href="https://m.booking.naver.com/booking/6/bizes/563071/items/4032576" target="_blank" rel="noopener">밀착피티 상담 예약하기</a></figure>
+    </div>
+    <div class="evp-dots" aria-hidden="true"><i class="on"></i><i></i></div>
+    <div class="evp-foot"><button type="button" class="evp-today">오늘 하루 보지 않기</button><button type="button" class="evp-close">닫기</button></div>
+  </div>
+</div>
+<script>
+/* 첫 방문 안내창: 12월 연말 이벤트 + 밀착피티. 2026-12-31까지 표시, ?evp=1 로 미리보기 */
+(function(){
+  var el=document.getElementById('evp'); if(!el) return;
+  var q=new URLSearchParams(location.search), force=q.get('evp')==='1';
+  var END=Date.parse('2027-01-01T00:00:00+09:00');
+  function today(){ return new Date(Date.now()+9*3600e3).toISOString().slice(0,10); }
+  var hid=null; try{ hid=localStorage.getItem('bf_evp_hide'); }catch(e){}
+  if(!force && (Date.now()>=END || hid===today())) return;
+  var track=document.getElementById('evpTrack'), tabs=el.querySelectorAll('.evp-tabs button'), dots=el.querySelectorAll('.evp-dots i'), cur=0;
+  function mark(i){ cur=i; [].forEach.call(tabs,function(b,k){ b.classList.toggle('on',k===i); b.setAttribute('aria-selected',k===i); }); [].forEach.call(dots,function(d,k){ d.classList.toggle('on',k===i); }); }
+  function go(i){ track.scrollTo({left:i*track.clientWidth,behavior:'smooth'}); mark(i); }
+  [].forEach.call(tabs,function(b){ b.addEventListener('click',function(){ go(+b.dataset.i); }); });
+  var raf; track.addEventListener('scroll',function(){ cancelAnimationFrame(raf); raf=requestAnimationFrame(function(){ var i=Math.round(track.scrollLeft/Math.max(1,track.clientWidth)); if(i!==cur) mark(i); }); },{passive:true});
+  var prevOv='';
+  function close(){ el.hidden=true; document.documentElement.style.overflow=prevOv; document.removeEventListener('keydown',onKey); }
+  function onKey(e){ if(e.key==='Escape') close(); }
+  el.querySelector('.evp-x').addEventListener('click',close);
+  el.querySelector('.evp-close').addEventListener('click',close);
+  el.querySelector('.evp-today').addEventListener('click',function(){ try{ localStorage.setItem('bf_evp_hide',today()); }catch(e){} close(); });
+  el.addEventListener('click',function(e){ if(e.target===el) close(); });
+  function open(){ prevOv=document.documentElement.style.overflow; document.documentElement.style.overflow='hidden'; el.hidden=false; mark(0); document.addEventListener('keydown',onKey); var x=el.querySelector('.evp-x'); x&&x.focus({preventScroll:true}); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',function(){ setTimeout(open,300); }); else setTimeout(open,300);
+})();
+/* 공간 영상: 화면에 보이면 소리 없이 재생, 벗어나면 멈춤 */
+(function(){
+  var v=document.getElementById('tourVideo'); if(!v||!('IntersectionObserver' in window)) return;
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var userPaused=false;
+  v.addEventListener('pause',function(){ if(v._auto) { v._auto=false; return; } if(!v.ended) userPaused=true; });
+  v.addEventListener('play',function(){ userPaused=false; });
+  new IntersectionObserver(function(es){ es.forEach(function(e){
+    if(e.isIntersecting){ if(!userPaused && v.paused){ var p=v.play(); p&&p.catch&&p.catch(function(){}); } }
+    else if(!v.paused){ v._auto=true; v.pause(); }
+  }); },{threshold:0.5}).observe(v);
+})();
+</script>
 
 <div id="zs" role="dialog" aria-modal="true" aria-label="공간 상세 보기" onclick="if(event.target===this)zsClose()"><div class="zs-panel"><button class="zs-close" type="button" aria-label="닫기" onclick="zsClose()">×</button><div id="zsBody"></div><div class="zs-all"><button type="button" onclick="zsClose();setTimeout(function(){var d=document.getElementById('facility-detail');if(!d.classList.contains('open'))toggleFacility();else d.scrollIntoView({block:'start'});},60)">다른 공간도 모두 보기</button></div></div></div>
 
