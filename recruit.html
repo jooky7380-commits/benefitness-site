@@ -372,7 +372,7 @@ footer .home{display:inline-block;margin-top:16px;padding:8px 14px;border-radius
     var btn=$('sendBtn'); btn.disabled=true; btn.textContent= files.length ? '파일 올리는 중…' : '보내는 중…';
     try{
       var up=[], folder=Date.now().toString(36)+rid(8);
-      for(var i=0;i<files.length;i++){ up.push(await upload(folder,files[i],i)); }
+      if(!$('hp').value){ for(var i=0;i<files.length;i++){ up.push(await upload(folder,files[i],i)); } }
       btn.textContent='보내는 중…';
       var certs=[].map.call(form.querySelectorAll('input[name=cert]:checked'),function(c){return c.value});
       var body={p:{hp:$('hp').value,consent:'true',role:r,roleEtc:$('roleEtc').value,name:nm,phone:ph,certs:r==='trainer'?certs:[],certEtc:r==='trainer'?$('certEtc').value:'',career:$('career').value,shift:$('shift').value,start:$('start').value,area:$('area').value,intro:$('intro').value,link:$('link').value,files:up,src:(q.get('utm_source')||document.referrer.replace(/^https?:\/\//,'').split('/')[0]||'direct'),ua:navigator.userAgent}};
