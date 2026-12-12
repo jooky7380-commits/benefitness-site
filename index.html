@@ -461,7 +461,7 @@ body.zs-lock{overflow:hidden}
     </div>
 
     <div class="fac-video reveal">
-      <video id="tourVideo" src="media/tour-720.mp4?v=1" poster="img/tour-poster.jpg?v=1" controls playsinline muted loop preload="none" aria-label="베네피트니스 내포점 공간 둘러보기 영상"></video>
+      <video id="tourVideo" src="media/tour-1080.mp4?v=1" data-sd="media/tour-720.mp4?v=1" poster="img/tour-poster.jpg?v=2" controls playsinline muted loop preload="none" aria-label="베네피트니스 내포점 공간 둘러보기 영상"></video>
       <p class="fac-video-cap">1분 만에 둘러보는 베네피트니스 내포점</p>
     </div>
 
@@ -1087,9 +1087,12 @@ body.zs-lock{overflow:hidden}
   function open(){ prevOv=document.documentElement.style.overflow; document.documentElement.style.overflow='hidden'; el.hidden=false; mark(0); document.addEventListener('keydown',onKey); var x=el.querySelector('.evp-x'); x&&x.focus({preventScroll:true}); }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',function(){ setTimeout(open,300); }); else setTimeout(open,300);
 })();
-/* 공간 영상: 화면에 보이면 소리 없이 재생, 벗어나면 멈춤 */
+/* 공간 영상: 화면에 보이면 소리 없이 재생, 벗어나면 멈춤 (2026-12-12 고화질 추가) */
 (function(){
-  var v=document.getElementById('tourVideo'); if(!v||!('IntersectionObserver' in window)) return;
+  var v=document.getElementById('tourVideo'); if(!v) return;
+  /* 기본은 고화질(1080p). 데이터 절약 모드이거나 느린 연결이면 가벼운 720p로 */
+  try{ var cn=navigator.connection||navigator.mozConnection||navigator.webkitConnection; if(cn && (cn.saveData || /(^|-)2g|3g/.test(cn.effectiveType||'')) && v.dataset.sd){ v.src=v.dataset.sd; } }catch(e){}
+  if(!('IntersectionObserver' in window)) return;
   if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var userPaused=false;
   v.addEventListener('pause',function(){ if(v._auto) { v._auto=false; return; } if(!v.ended) userPaused=true; });
