@@ -496,6 +496,19 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
 .ft-area details summary::after{content:none}
 .ft-area details p{margin:8px 0 0;font-size:12.5px;line-height:1.7;color:rgba(255,255,255,.55)}
 #gnb a.gnb-hire{color:var(--ink);font-weight:600}
+
+.fac-plus{margin-top:28px}
+.fac-plus-h{font-size:13px;color:var(--ink3);letter-spacing:-.01em;margin:0 0 10px 4px}
+.fac-plus-row{display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.fac-plus-row button{appearance:none;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;padding:18px 22px 18px;display:block;position:relative;transition:background .2s ease}
+.fac-plus-row button+button{border-left:1px solid var(--line)}
+.fac-plus-row button:hover{background:var(--bg2)}
+.fac-plus-row button:focus-visible{outline:2px solid var(--warm);outline-offset:-2px}
+.fac-plus-row em{display:block;font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:.12em;color:var(--warm);margin-bottom:4px}
+.fac-plus-row b{display:block;font-size:15px;letter-spacing:-.02em;margin-bottom:3px}
+.fac-plus-row span{display:block;font-size:13px;color:var(--ink2);line-height:1.5}
+.fac-plus-row b::after{content:" ›";color:var(--ink3);font-weight:400}
+@media (max-width:560px){.fac-plus{margin-top:20px}.fac-plus-row{grid-template-columns:1fr;border-radius:18px}.fac-plus-row button{padding:14px 18px}.fac-plus-row button+button{border-left:0;border-top:1px solid var(--line)}}
 </style>
 </head>
 <body>
@@ -548,6 +561,15 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
       <div class="fac-item reveal" role="button" tabindex="0" onclick="openZone('img/massage_1.jpg')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openZone('img/massage_1.jpg')}"><img src="img/massage_1.jpg" alt="" loading="lazy" decoding="async"><span class="tag">◌ 쉬어 갈 수 있게</span><div class="cap"><b>프리미엄 안마존</b><span>바디프랜드 최상위 라인 · 무중력 모드</span></div></div>
       <div class="fac-item reveal" role="button" tabindex="0" onclick="openZone('img/posing_1.jpg')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openZone('img/posing_1.jpg')}"><img src="img/posing_1.jpg" alt="" loading="lazy" decoding="async"><span class="tag">◐ 보이지 않게</span><div class="cap"><b>프라이빗 포징룸 · 포토존</b><span>전·후면 거울과 조명, 인증샷 포토존</span></div></div>
       <div class="fac-item reveal" role="button" tabindex="0" onclick="openZone('img/eat_5.jpg')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openZone('img/eat_5.jpg')}"><img src="img/eat_5.jpg" alt="" loading="lazy" decoding="async"><span class="tag">◌ 쉬어 갈 수 있게</span><div class="cap"><b>휴게 라운지 · 취식공간</b><span>자판기 식단 · 제빙기 · 전자레인지</span></div></div>
+    </div>
+
+    <div class="fac-plus reveal" aria-label="보이지 않는 곳까지">
+      <p class="fac-plus-h">보이지 않는 곳까지, 조용히 챙겼어요</p>
+      <div class="fac-plus-row">
+        <button type="button" onclick="openZone('img/card_air.jpg')"><em>AIR</em><b>구역마다 공기청정기</b><span>코웨이 최상위 라인 공기청정기를 구역마다 두어, 숨 쉬는 공기까지 책임집니다.</span></button>
+        <button type="button" onclick="openZone('img/card_pain.jpg')"><em>CARE</em><b>VIP 통증관리</b><span>치료사 출신 선생님이 별도의 VIP 공간에서 통증을 따로 살펴드려요.</span></button>
+        <button type="button" onclick="openZone('img/card_tanning.jpg')"><em>TANNING</em><b>고출력 프리미엄 태닝</b><span>국내외 최상위 라인 고출력 태닝기기로, 운동 후 한 번에 마무리해요.</span></button>
+      </div>
     </div>
 
     <div class="why reveal">
@@ -619,7 +641,7 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
       <div class="zone">
         <div class="zone-photos"><img class="wide" src="img/card_pain.jpg" onclick="lb(this.src)" alt="" loading="lazy" decoding="async"><div class="tap">사진을 누르면 잘리지 않은 전체 사진으로 볼 수 있어요</div></div>
         <div class="zone-text"><span class="tag">THERAPY ROOM</span><h3>베네핏 통증관리룸</h3>
-          <p>아파서 운동이 어려우신가요? 치료사 면허와 실제 병원 근무 이력을 가진 트레이너가 직접 운용하는, 원인 중심의 통증 관리 공간이에요.</p>
+          <p>아파서 운동이 어려우신가요? 치료사 면허와 실제 병원 근무 이력을 가진 선생님이 별도의 VIP 공간에서 직접 살펴드리는, 원인 중심의 통증 관리 공간이에요.</p>
           <ul><li>병원 치료 후 일상과 운동으로 안전하게 돌아오고 싶은 분</li><li>반복되는 통증의 근본 원인을 찾고 싶은 분</li><li>마사지·찜질로는 해결되지 않던 만성 통증을 관리하고 싶은 분</li><li>운동이 필요한 건 알지만 어디서부터 시작할지 막막한 분</li></ul>
         </div>
       </div>
