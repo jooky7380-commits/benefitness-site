@@ -497,18 +497,18 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
 .ft-area details p{margin:8px 0 0;font-size:12.5px;line-height:1.7;color:rgba(255,255,255,.55)}
 #gnb a.gnb-hire{color:var(--ink);font-weight:600}
 
-.fac-plus{margin-top:28px}
-.fac-plus-h{font-size:13px;color:var(--ink3);letter-spacing:-.01em;margin:0 0 10px 4px}
-.fac-plus-row{display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
-.fac-plus-row button{appearance:none;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;padding:18px 22px 18px;display:block;position:relative;transition:background .2s ease}
-.fac-plus-row button+button{border-left:1px solid var(--line)}
-.fac-plus-row button:hover{background:var(--bg2)}
-.fac-plus-row button:focus-visible{outline:2px solid var(--warm);outline-offset:-2px}
-.fac-plus-row em{display:block;font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:.12em;color:var(--warm);margin-bottom:4px}
-.fac-plus-row b{display:block;font-size:15px;letter-spacing:-.02em;margin-bottom:3px}
-.fac-plus-row span{display:block;font-size:13px;color:var(--ink2);line-height:1.5}
+.fac-plus{margin-top:32px}
+.fac-plus-h{font-size:13px;color:var(--ink3);letter-spacing:-.01em;margin:0 0 12px 2px}
+.fac-plus-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.fac-plus-row button{appearance:none;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;padding:0;display:block;min-width:0}
+.fac-plus-row .ph{display:block;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:var(--bg2);margin-bottom:10px}
+.fac-plus-row img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.fac-plus-row button:hover img{transform:scale(1.04)}
+.fac-plus-row button:focus-visible .ph{outline:2px solid var(--warm);outline-offset:2px}
+.fac-plus-row b{display:block;font-size:16px;letter-spacing:-.02em;line-height:1.35}
 .fac-plus-row b::after{content:" ›";color:var(--ink3);font-weight:400}
-@media (max-width:560px){.fac-plus{margin-top:20px}.fac-plus-row{grid-template-columns:1fr;border-radius:18px}.fac-plus-row button{padding:14px 18px}.fac-plus-row button+button{border-left:0;border-top:1px solid var(--line)}}
+.fac-plus-row .sub{display:block;font-size:13px;color:var(--ink2);margin-top:2px;line-height:1.4}
+@media (max-width:560px){.fac-plus{margin-top:22px}.fac-plus-row{gap:8px}.fac-plus-row .ph{aspect-ratio:1/1;border-radius:14px;margin-bottom:8px}.fac-plus-row b{font-size:13.5px}.fac-plus-row b::after{content:""}.fac-plus-row .sub{font-size:11.5px}}
 </style>
 </head>
 <body>
@@ -563,15 +563,14 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
       <div class="fac-item reveal" role="button" tabindex="0" onclick="openZone('img/eat_5.jpg')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openZone('img/eat_5.jpg')}"><img src="img/eat_5.jpg" alt="" loading="lazy" decoding="async"><span class="tag">◌ 쉬어 갈 수 있게</span><div class="cap"><b>휴게 라운지 · 취식공간</b><span>자판기 식단 · 제빙기 · 전자레인지</span></div></div>
     </div>
 
-    <div class="fac-plus reveal" aria-label="보이지 않는 곳까지">
+    <div class="fac-plus reveal">
       <p class="fac-plus-h">보이지 않는 곳까지, 조용히 챙겼어요</p>
       <div class="fac-plus-row">
-        <button type="button" onclick="openZone('img/card_air.jpg')"><em>AIR</em><b>구역마다 공기청정기</b><span>코웨이 최상위 라인 공기청정기를 구역마다 두어, 숨 쉬는 공기까지 책임집니다.</span></button>
-        <button type="button" onclick="openZone('img/card_pain.jpg')"><em>CARE</em><b>VIP 통증관리</b><span>치료사 출신 선생님이 별도의 VIP 공간에서 통증을 따로 살펴드려요.</span></button>
-        <button type="button" onclick="openZone('img/card_tanning.jpg')"><em>TANNING</em><b>고출력 프리미엄 태닝</b><span>국내외 최상위 라인 고출력 태닝기기로, 운동 후 한 번에 마무리해요.</span></button>
+        <button type="button" onclick="openZone('img/card_air.jpg')" aria-label="공기청정기 자세히 보기"><span class="ph"><img src="img/plus_air.jpg?v=1" alt="" loading="lazy" decoding="async"></span><b>공기청정기</b><span class="sub">구역마다 24시간</span></button>
+        <button type="button" onclick="openZone('img/card_pain.jpg')" aria-label="VIP 통증관리 자세히 보기"><span class="ph"><img src="img/plus_pain.jpg?v=1" alt="" loading="lazy" decoding="async"></span><b>VIP 통증관리</b><span class="sub">치료사 출신 선생님</span></button>
+        <button type="button" onclick="openZone('img/card_tanning.jpg')" aria-label="프리미엄 태닝 자세히 보기"><span class="ph"><img src="img/plus_tan.jpg?v=1" alt="" loading="lazy" decoding="async"></span><b>프리미엄 태닝</b><span class="sub">고출력 최상위 기기</span></button>
       </div>
     </div>
-
     <div class="why reveal">
       <div><span>◐</span><div><b>보이지 않게</b><p>통으로 뚫린 공간 대신 10개 구획. 누가 나를 본다는 느낌이 없도록.</p></div></div>
       <div><span>◷</span><div><b>기다리지 않게</b><p>자주 쓰는 기구는 4대씩. 피크 시간에도 흐름이 끊기지 않도록.</p></div></div>
@@ -661,9 +660,9 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
       </div>
       <div class="zone">
         <div class="zone-photos"><img class="wide" src="img/card_air.jpg" onclick="lb(this.src)" alt="" loading="lazy" decoding="async"><div class="tap">사진을 누르면 잘리지 않은 전체 사진으로 볼 수 있어요</div></div>
-        <div class="zone-text"><span class="tag">AIR</span><h3>향균 공기청정기 상시 가동</h3>
+        <div class="zone-text"><span class="tag">AIR</span><h3>항균 공기청정기 상시 가동</h3>
           <p>코웨이 최상위 레벨 공기청정기가 구역별로 24시간 돌아갑니다. 숨이 가빠지는 순간에도 공기만큼은 깨끗하게.</p>
-          <div class="chips"><span>에어클린 향균 필터</span><span>4면 흡입 360도 청정</span></div>
+          <div class="chips"><span>에어클린 항균 필터</span><span>4면 흡입 360도 청정</span></div>
         </div>
       </div>
       <div class="zone">
