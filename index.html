@@ -1053,7 +1053,7 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
         <h3><small>체중 때문에 눈치가 보이는 분</small>“제가 가면 다들 쳐다볼 것 같아요.”</h3>
         <p>그래서 공간을 10개 구획으로 나눴어요. 스트레칭도 파티션 안에서, 운동도 시선이 닿지 않는 구역에서. 그리고 솔직히 말씀드리면, 다들 자기 운동하느라 바빠서 아무도 보지 않아요. 오늘 오신 걸로 이미 충분히 잘하신 거예요.</p>
         <div class="ref"><b>실제 회원 이야기</b>“구역별로 구분되어 있어 초보자인 사람도 운동할 때 편합니다.”</div>
-        <a href="#facility">구획별 공간 보기 →</a>
+        <a href="img/zones_10.jpg?v=3" onclick="lb('img/zones_10.jpg?v=3');return false;">구획별 공간 보기 →</a>
       </div>
       <div class="feel-card reveal">
         <div class="mark">🍂</div>
@@ -1081,7 +1081,7 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
         <h3><small>아파서 운동이 두려운 분</small>“허리가 안 좋아서 운동은 무리예요.”</h3>
         <p>그래서 통증관리룸이 있어요. 치료사 출신 선생님이 움직임을 먼저 살피고, 아픈 날은 그날 상태에 맞춰 강도를 낮춥니다. 운동은 통증을 키우는 게 아니라, 통증의 이유를 찾는 일이기도 해요.</p>
         <div class="ref"><b>실제 회원 이야기</b>“왜 통증이 생기는지 설명해주셔서 이해가 잘 됐고, 수업 받은 날 몸이 훨씬 편해졌어요.”</div>
-        <a href="#coaches">치료사 출신 선생님 보기 →</a>
+        <a href="#coaches" onclick="goCoach('최하은');return false;">치료사 출신 선생님 보기 →</a>
       </div>
       <div class="feel-card wide reveal">
         <div style="flex:1">
@@ -1240,6 +1240,18 @@ function lbClose(fromPop){
   var el=document.getElementById('lb'); if(!el.classList.contains('open')) return;
   el.classList.remove('open');
   if(!fromPop&&history.state&&history.state.lb){ skipPop=true; history.back(); }
+}
+function goCoach(name){
+  var g=document.getElementById('coachGrid'), card=null;
+  if(!g){ location.hash='coaches'; return; }
+  g.querySelectorAll('.coach').forEach(function(c){ var t=c.querySelector('h3'); if(!card&&t&&t.textContent.trim()===name) card=c; });
+  if(!card){ location.hash='coaches'; return; }
+  if(card.offsetParent===null){ var mb=document.getElementById('coachMore'); if(mb&&g.classList.contains('collapsed')) mb.click(); }
+  if(location.hash!=='#coaches') history.pushState(null,'','#coaches');
+  var first=g.querySelector('.coach');
+  g.scrollTo({left:Math.max(0,card.offsetLeft-(first?first.offsetLeft:0)),behavior:'auto'});
+  var top=card.getBoundingClientRect().top+window.scrollY-(parseInt(getComputedStyle(document.getElementById('coaches')).scrollMarginTop)||90);
+  window.scrollTo({top:top,behavior:'auto'});
 }
 function openZone(src){
   var file=src.split('?')[0].split('/').pop(), zone=null;
