@@ -544,6 +544,11 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
 @media(max-width:360px){.hero .wrap,.feel .wrap{padding-inline:18px}.hero .wrap{padding-block:62px 28px}.hero h1{font-size:7.25vw}.hero .hero-lines{font-size:clamp(13px,3.95vw,14px)}.first-copy h2{font-size:8.5vw}.first-terms strong,.pcard .intro-fee strong{font-size:16px}.feel-grid.rail{margin-inline:-18px;padding-inline:18px;scroll-padding-left:18px}}
 @media(max-width:760px){.hero .wrap{padding-top:38px}.hero .hero-lines{line-height:1.57;letter-spacing:-.025em}.hero .hero-lines>span+span{margin-top:.85em}.hero h1{margin-bottom:20px}}
 .hero .hero-lines>.hl{margin-top:1.15em}
+.hero .hero-lines i{font-style:normal;display:inline-block}
+@media(min-width:761px){.hero .wrap{text-align:center}.hero h1,.hero .hero-lines{margin-left:auto;margin-right:auto}.hero .actions,.hero .stats{justify-content:center}.hero .stats{gap:36px 56px}}
+.st,.ph{font:inherit;color:inherit}
+.hero .hero-lines>span>span{text-wrap:wrap}.ph{display:inline-block}
+@media(max-width:760px){.st{display:block}.st+.st,b+.st{margin-top:.3em}.feel-card p,.qna .a p,.story .quote,.app-card p,.pcard p,.lead{text-wrap:pretty}}
 </style>
 </head>
 <body>
@@ -561,8 +566,8 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
     <h1>헬스장이 무서운<br>사람을 위한 헬스장</h1>
     <p class="hero-lines">
       <span><span>기구 사용법을 몰라서 어색할까 봐,</span><span>다른 사람들의 시선이 신경 쓰일까 봐,</span><span>비싼 PT를 권유받거나 등록을 재촉받을까 봐.</span><span>망설이시는 거 알아요.</span></span>
-      <span><span>시선이 덜 닿는 공간, 부담을 줄인 입문 수업,</span><span>운동하기 싫은 날엔 책만 읽다 가도 되는 라운지까지.</span></span>
-      <span class="hl"><span>운동이 처음인 여동생을 기준으로 설계했습니다.</span><span>이 공간이 편안해지셨으면 좋겠습니다.</span></span>
+      <span><span>시선이 덜 닿는 공간, <i>부담을 줄인 입문 수업,</i></span><span>운동하기 싫은 날엔 <i>책만 읽다 가도 되는 라운지까지.</i></span></span>
+      <span class="hl"><span>운동이 처음인 여동생을 <i>기준으로 설계했습니다.</i></span></span>
     </p>
     <div class="actions">
       <a class="btn warm" href="#facility">공간 먼저 둘러보기</a>
@@ -583,7 +588,7 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
     <div class="center reveal">
       <span class="label">공간 안내</span>
       <h2>처음 가는 곳이라<br>조금 어색하다면</h2>
-      <p class="lead">오시기 전에 영상으로 한 바퀴 둘러보세요. 다른 사람의 시선이 신경 쓰이지 않도록 운동 공간을 10개로 나누고, 스트레칭하는 자리에는 칸막이를 뒀어요.</p>
+      <p class="lead"><i class="st"><i class="ph">오시기 전에 영상으로</i> <i class="ph">한 바퀴 둘러보세요.</i></i> <i class="st"><i class="ph">다른 사람의 시선이</i> <i class="ph">신경 쓰이지 않도록</i> <i class="ph">운동 공간을 10개로 나누고,</i> <i class="ph">스트레칭하는 자리에는</i> <i class="ph">칸막이를 뒀어요.</i></i></p>
     </div>
 
     <div class="fac-video reveal">
@@ -605,16 +610,16 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
     <div class="fac-plus reveal">
       <p class="fac-plus-h">보이지 않는 곳까지, 조용히 챙겼어요</p>
       <div class="fac-plus-row">
-        <button type="button" onclick="openZone('img/card_air.jpg')" aria-label="공기청정기 자세히 보기"><span class="ph"><img src="img/plus_air.jpg?v=1" alt="" loading="lazy" decoding="async"></span><b>공기청정기</b><span class="sub">구역마다 24시간</span></button>
-        <button type="button" onclick="openZone('img/card_pain.jpg')" aria-label="VIP 통증관리 자세히 보기"><span class="ph"><img src="img/plus_pain.jpg?v=1" alt="" loading="lazy" decoding="async"></span><b>VIP 통증관리</b><span class="sub">치료사 출신 선생님</span></button>
-        <button type="button" onclick="openZone('img/card_tanning.jpg')" aria-label="프리미엄 태닝 자세히 보기"><span class="ph"><img src="img/plus_tan.jpg?v=1" alt="" loading="lazy" decoding="async"></span><b>프리미엄 태닝</b><span class="sub">고출력 최상위 기기</span></button>
+        <button type="button" onclick="openZone('img/card_air.jpg')" aria-label="공기청정기 자세히 보기"><i class="ph"><img src="img/plus_air.jpg?v=1" alt="" loading="lazy" decoding="async"></i><b>공기청정기</b><span class="sub">구역마다 24시간</span></button>
+        <button type="button" onclick="openZone('img/card_pain.jpg')" aria-label="VIP 통증관리 자세히 보기"><i class="ph"><img src="img/plus_pain.jpg?v=1" alt="" loading="lazy" decoding="async"></i><b>VIP 통증관리</b><span class="sub">치료사 출신 선생님</span></button>
+        <button type="button" onclick="openZone('img/card_tanning.jpg')" aria-label="프리미엄 태닝 자세히 보기"><i class="ph"><img src="img/plus_tan.jpg?v=1" alt="" loading="lazy" decoding="async"></i><b>프리미엄 태닝</b><span class="sub">고출력 최상위 기기</span></button>
       </div>
     </div>
     <div class="why reveal">
-      <div><span>◐</span><div><b>보이지 않게</b><p>통으로 뚫린 공간 대신 10개 구획. 누가 나를 본다는 느낌이 없도록.</p></div></div>
-      <div><span>◷</span><div><b>기다리지 않게</b><p>자주 쓰는 기구는 4대씩. 피크 시간에도 흐름이 끊기지 않도록.</p></div></div>
-      <div><span>◌</span><div><b>쉬어 갈 수 있게</b><p>라운지에서 책을 읽거나 휴게실에서 간식을 드셔도 돼요. 안마존과 넉넉한 샤워실도 있어요.</p></div></div>
-      <div><span>◍</span><div><b>안심할 수 있게</b><p>분기별 불법촬영 탐지 점검, 안면인식 출입. 마음 놓고 다닐 수 있도록.</p></div></div>
+      <div><span>◐</span><div><b>보이지 않게</b><p><i class="st"><i class="ph">통으로 뚫린 공간</i> <i class="ph">대신 10개 구획.</i></i> <i class="st"><i class="ph">누가 나를 본다는</i> <i class="ph">느낌이 없도록.</i></i></p></div></div>
+      <div><span>◷</span><div><b>기다리지 않게</b><p><i class="st"><i class="ph">자주 쓰는 기구는</i> <i class="ph">4대씩.</i></i> <i class="st"><i class="ph">피크 시간에도</i> <i class="ph">흐름이 끊기지 않도록.</i></i></p></div></div>
+      <div><span>◌</span><div><b>쉬어 갈 수 있게</b><p><i class="st"><i class="ph">라운지에서</i> <i class="ph">책을 읽거나</i> <i class="ph">휴게실에서</i> <i class="ph">간식을 드셔도 돼요.</i></i> <i class="st"><i class="ph">안마존과 넉넉한</i> <i class="ph">샤워실도 있어요.</i></i></p></div></div>
+      <div><span>◍</span><div><b>안심할 수 있게</b><p><i class="st"><i class="ph">분기별 불법촬영</i> <i class="ph">탐지 점검,</i> <i class="ph">안면인식 출입.</i></i> <i class="st"><i class="ph">마음 놓고</i> <i class="ph">다닐 수 있도록.</i></i></p></div></div>
     </div>
 
     <div class="fac-more"><button class="btn ink" id="facMoreBtn" onclick="toggleFacility()">공간 전체 보기</button></div>
@@ -734,13 +739,13 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
     <div class="reveal">
       <span class="label" style="color:#c96f6f">여성 안심 헬스장</span>
       <h2>내 여자친구, 내 여동생.<br><em>믿고 맡기셔도 됩니다.</em></h2>
-      <p class="lead">운동을 시작하는 데 ‘안전’이 고민이 되어서는 안 되니까요. 보이지 않는 곳까지 우리가 먼저 확인합니다.</p>
+      <p class="lead"><i class="st"><i class="ph">운동을 시작하는 데</i> <i class="ph">‘안전’이 고민이 되어서는</i> <i class="ph">안 되니까요.</i></i> <i class="st"><i class="ph">보이지 않는 곳까지</i> <i class="ph">우리가 먼저 확인합니다.</i></i></p>
       <ul>
-        <li><span>🔍</span><div><b>분기별 불법촬영 탐지 전문 점검</b><p>화장실 · 샤워실 · 탈의실을 전문업체에 의뢰해 정기 검열하고, 점검 확인서를 센터에 게시합니다.</p></div></li>
-        <li><span>🪪</span><div><b>회원 본인만 들어올 수 있는 출입</b><p>안면인식 입장으로 카드 대여·도용이 불가능해요. 누가 들어왔는지 기록이 남습니다.</p></div></li>
-        <li><span>🚿</span><div><b>남·녀 분리된 넉넉한 탈의실 · 샤워실</b><p>기다리지 않고, 다른 회원과 부딪히지 않는 넓이. 관리 상태는 후기가 말해줍니다.</p></div></li>
-        <li><span>👩‍🏫</span><div><b>여성 선생님 선택 가능</b><p>여성 트레이너에게 배우고 싶다면 상담 때 말씀해 주세요. 치료사 출신 여성 마스터 트레이너가 있어요.</p></div></li>
-        <li><span>🌿</span><div><b>시선이 닿지 않는 구획형 공간</b><p>파티션 스트레칭존, 분리된 웨이트존. 은은한 조명으로 과한 노출감을 줄였습니다.</p></div></li>
+        <li><span>🔍</span><div><b>분기별 불법촬영 탐지 전문 점검</b><p><i class="st"><i class="ph">화장실 · 샤워실 · 탈의실을</i> <i class="ph">전문업체에 의뢰해 정기 검열하고,</i> <i class="ph">점검 확인서를 센터에 게시합니다.</i></i></p></div></li>
+        <li><span>🪪</span><div><b>회원 본인만 들어올 수 있는 출입</b><p><i class="st"><i class="ph">안면인식 입장으로</i> <i class="ph">카드 대여·도용이 불가능해요.</i></i> <i class="st"><i class="ph">누가 들어왔는지</i> <i class="ph">기록이 남습니다.</i></i></p></div></li>
+        <li><span>🚿</span><div><b>남·녀 분리된 넉넉한 탈의실 · 샤워실</b><p><i class="st"><i class="ph">기다리지 않고,</i> <i class="ph">다른 회원과 부딪히지 않는 넓이.</i></i> <i class="st"><i class="ph">관리 상태는</i> <i class="ph">후기가 말해줍니다.</i></i></p></div></li>
+        <li><span>👩‍🏫</span><div><b>여성 선생님 선택 가능</b><p><i class="st"><i class="ph">여성 트레이너에게 배우고 싶다면</i> <i class="ph">상담 때 말씀해 주세요.</i></i> <i class="st"><i class="ph">치료사 출신</i> <i class="ph">여성 마스터 트레이너가 있어요.</i></i></p></div></li>
+        <li><span>🌿</span><div><b>시선이 닿지 않는 구획형 공간</b><p><i class="st"><i class="ph">파티션 스트레칭존,</i> <i class="ph">분리된 웨이트존.</i></i> <i class="st"><i class="ph">은은한 조명으로</i> <i class="ph">과한 노출감을 줄였습니다.</i></i></p></div></li>
       </ul>
       <div class="cert"><img src="img/safety_check.jpg" onclick="lb(this.src)" alt="불법촬영카메라 점검 확인서" loading="lazy" decoding="async"><div><b>불법촬영카메라 점검 확인서</b>전문 탐지업체 점검 · 피트니스 내 설치 장비 없음 확인 (센터 게시본)</div></div>
       <p class="quote">“운동만 신경 쓰세요. 나머지는 우리가 신경 쓸게요.”</p>
@@ -754,7 +759,7 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
     <div class="center reveal">
       <span class="label">COACHES</span>
       <h2>사람이 사람을 가르칩니다.</h2>
-      <p class="lead"><b>베네피트니스 트레이너들은 국가자격증을 보유하고 있어요.</b> 그리고 자격증보다 중요한 건 사람에 대한 이해라고 믿어요. 치료사 출신, 선수 출신, 체형교정 전문까지. 목적과 성향에 맞는 선생님을 고를 수 있고, 원하는 선생님이 있다면 상담 때 말씀해 주세요.</p>
+      <p class="lead"><b><i class="st"><i class="ph">베네피트니스 트레이너들은</i> <i class="ph">국가자격증을 보유하고 있어요.</i></i></b> <i class="st"><i class="ph">그리고 자격증보다 중요한 건</i> <i class="ph">사람에 대한 이해라고 믿어요.</i></i> <i class="st"><i class="ph">치료사 출신, 선수 출신,</i> <i class="ph">체형교정 전문까지.</i></i> <i class="st"><i class="ph">목적과 성향에 맞는</i> <i class="ph">선생님을 고를 수 있고,</i> <i class="ph">원하는 선생님이 있다면</i> <i class="ph">상담 때 말씀해 주세요.</i></i></p>
     </div>
 
     <div class="coach-grid rail" id="coachGrid">
@@ -859,7 +864,7 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
     <div class="reveal">
       <span class="label">MOMENTS</span>
       <h2>백 번 설명보다,<br><em>함께 웃은 사진 한 장.</em></h2>
-      <p class="lead">수업이 끝나면 선생님과 거울 앞에서 한 장씩 남깁니다. 처음 온 날의 긴장이 이 표정으로 바뀝니다. 전부 내포점에서 실제 회원님과 찍은 사진이에요.</p>
+      <p class="lead"><i class="st"><i class="ph">수업이 끝나면 선생님과</i> <i class="ph">거울 앞에서 한 장씩 남깁니다.</i></i> <i class="st"><i class="ph">처음 온 날의 긴장이</i> <i class="ph">이 표정으로 바뀝니다.</i></i> <i class="st"><i class="ph">전부 내포점에서</i> <i class="ph">실제 회원님과 찍은 사진이에요.</i></i></p>
       <div class="count"><div><b>78<em>+</em></b>지금까지 모인 순간</div><div><b>매주</b>새로 추가되는 중</div><div><b>100%</b>동의받은 사진만</div></div>
     </div>
     <div class="marquee">
@@ -875,26 +880,26 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
     <div class="center reveal">
       <span class="label">BN APP · 체계적인 PT 관리</span>
       <h2>수업이 끝나도,<br>관리는 이어집니다.</h2>
-      <p class="lead">베네피트니스에서 PT를 받으시면, 센터가 직접 만든 회원 앱으로 관리를 받아요. 수업 시간만이 아니라 혼자 운동하는 날과 드시는 것까지, 담당 선생님이 함께 봐요.</p>
+      <p class="lead"><i class="st"><i class="ph">베네피트니스에서 PT를 받으시면,</i> <i class="ph">센터가 직접 만든 회원 앱으로</i> <i class="ph">관리를 받아요.</i></i> <i class="st"><i class="ph">수업 시간만이 아니라</i> <i class="ph">혼자 운동하는 날과</i> <i class="ph">드시는 것까지,</i> <i class="ph">담당 선생님이 함께 봐요.</i></i></p>
     </div>
     <div class="app-grid" id="appGrid">
-      <div class="app-card reveal"><img src="img/bn-app-1.jpg?v=2" alt="수업 일지 앱 화면 예시: 수업 중 찍은 자세 영상 2개, 오늘 한 운동과 무게, 선생님 한마디" loading="lazy" width="800" height="1000"><div class="tx"><span class="no">01 · 수업 일지</span><h3>매 수업이 기록으로 남아요</h3><p>수업 중 찍은 자세 영상과 오늘 한 운동·무게, 선생님 한마디가 날짜별로 쌓여요. 집에서도 영상을 다시 보며 자세를 확인할 수 있어요.</p></div></div>
-      <div class="app-card reveal"><img src="img/bn-app-2.jpg?v=1" alt="개인운동 앱 화면 예시: 수업에서 배운 동작으로 짠 오늘의 운동 체크리스트" loading="lazy" width="800" height="1000"><div class="tx"><span class="no">02 · 개인운동</span><h3>수업 없는 날도 혼자가 아니에요</h3><p>수업에서 배운 동작으로 그날 할 운동을 짜 드려요. 하고 나서 체크하면 선생님이 확인하고, 느낌에 맞춰 다음 운동을 조절해요.</p></div></div>
-      <div class="app-card reveal"><img src="img/bn-app-3.jpg?v=2" alt="식단·체중 앱 화면 예시: 점심 식단 사진의 칼로리 분석과 선생님 확인, 공복 체중" loading="lazy" width="800" height="1000"><div class="tx"><span class="no">03 · 식단 · 체중</span><h3>먹는 것까지 함께 봐요</h3><p>음식 사진을 올리면 칼로리를 어림해 드리고, 선생님이 식단을 확인해요. 공복 체중을 남기면 선생님에게 바로 전달돼요.</p></div></div>
-      <div class="app-card reveal"><img src="img/bn-app-4.jpg?v=1" alt="스트레칭 앱 화면 예시: 선생님이 골라 준 스트레칭을 3D 동작으로 보고 따라 하기" loading="lazy" width="800" height="1000"><div class="tx"><span class="no">04 · 스트레칭</span><h3>집에서도 바른 자세로</h3><p>선생님이 골라 준 스트레칭을 3D 동작으로 돌려 보며 따라 해요. 허리, 목, 어깨처럼 불편한 곳별로 찾아볼 수도 있어요.</p></div></div>
-      <div class="app-card reveal"><div class="am"><video src="media/gym-3d.mp4?v=1" poster="img/gym-3d.jpg?v=1" muted loop playsinline preload="none" width="776" height="968" aria-label="기구 사용법 3D 시범 장면: 회원님이 파워 레그프레스에 앉아 발판을 밀고 무릎을 굽혔다 펴는 동작을 여러 각도로 보여 주는 모습"></video><span class="am-tag">3D 시범 · 파워 레그프레스</span></div><div class="tx"><span class="no">05 · 기구 사용법</span><h3>기구도 3D로 미리 봐요</h3><p>헬스장이 처음이면 기구 앞에서 어디에 앉고 무엇을 잡아야 할지 막막하죠. 앉는 자세부터 무게 맞추기, 마무리까지 3D 동작으로 먼저 보고 오시면 당황하지 않고 시작할 수 있어요.</p></div></div>
+      <div class="app-card reveal"><img src="img/bn-app-1.jpg?v=2" alt="수업 일지 앱 화면 예시: 수업 중 찍은 자세 영상 2개, 오늘 한 운동과 무게, 선생님 한마디" loading="lazy" width="800" height="1000"><div class="tx"><span class="no">01 · 수업 일지</span><h3>매 수업이 기록으로 남아요</h3><p><i class="st"><i class="ph">수업 중 찍은 자세 영상과</i> <i class="ph">오늘 한 운동·무게,</i> <i class="ph">선생님 한마디가</i> <i class="ph">날짜별로 쌓여요.</i></i> <i class="st"><i class="ph">집에서도 영상을 다시 보며</i> <i class="ph">자세를 확인할 수 있어요.</i></i></p></div></div>
+      <div class="app-card reveal"><img src="img/bn-app-2.jpg?v=1" alt="개인운동 앱 화면 예시: 수업에서 배운 동작으로 짠 오늘의 운동 체크리스트" loading="lazy" width="800" height="1000"><div class="tx"><span class="no">02 · 개인운동</span><h3>수업 없는 날도 혼자가 아니에요</h3><p><i class="st"><i class="ph">수업에서 배운 동작으로</i> <i class="ph">그날 할 운동을 짜 드려요.</i></i> <i class="st"><i class="ph">하고 나서 체크하면</i> <i class="ph">선생님이 확인하고,</i> <i class="ph">느낌에 맞춰</i> <i class="ph">다음 운동을 조절해요.</i></i></p></div></div>
+      <div class="app-card reveal"><img src="img/bn-app-3.jpg?v=2" alt="식단·체중 앱 화면 예시: 점심 식단 사진의 칼로리 분석과 선생님 확인, 공복 체중" loading="lazy" width="800" height="1000"><div class="tx"><span class="no">03 · 식단 · 체중</span><h3>먹는 것까지 함께 봐요</h3><p><i class="st"><i class="ph">음식 사진을 올리면</i> <i class="ph">칼로리를 어림해 드리고,</i> <i class="ph">선생님이 식단을 확인해요.</i></i> <i class="st"><i class="ph">공복 체중을 남기면</i> <i class="ph">선생님에게 바로 전달돼요.</i></i></p></div></div>
+      <div class="app-card reveal"><img src="img/bn-app-4.jpg?v=1" alt="스트레칭 앱 화면 예시: 선생님이 골라 준 스트레칭을 3D 동작으로 보고 따라 하기" loading="lazy" width="800" height="1000"><div class="tx"><span class="no">04 · 스트레칭</span><h3>집에서도 바른 자세로</h3><p><i class="st"><i class="ph">선생님이 골라 준 스트레칭을</i> <i class="ph">3D 동작으로 돌려 보며</i> <i class="ph">따라 해요.</i></i> <i class="st"><i class="ph">허리, 목, 어깨처럼</i> <i class="ph">불편한 곳별로</i> <i class="ph">찾아볼 수도 있어요.</i></i></p></div></div>
+      <div class="app-card reveal"><div class="am"><video src="media/gym-3d.mp4?v=1" poster="img/gym-3d.jpg?v=1" muted loop playsinline preload="none" width="776" height="968" aria-label="기구 사용법 3D 시범 장면: 회원님이 파워 레그프레스에 앉아 발판을 밀고 무릎을 굽혔다 펴는 동작을 여러 각도로 보여 주는 모습"></video><span class="am-tag">3D 시범 · 파워 레그프레스</span></div><div class="tx"><span class="no">05 · 기구 사용법</span><h3>기구도 3D로 미리 봐요</h3><p><i class="st"><i class="ph">헬스장이 처음이면</i> <i class="ph">기구 앞에서 어디에 앉고</i> <i class="ph">무엇을 잡아야 할지 막막하죠.</i></i> <i class="st"><i class="ph">앉는 자세부터 무게 맞추기,</i> <i class="ph">마무리까지 3D 동작으로</i> <i class="ph">먼저 보고 오시면</i> <i class="ph">당황하지 않고</i> <i class="ph">시작할 수 있어요.</i></i></p></div></div>
     </div>
     <div class="app-flow reveal">
       <b>베네피트니스 PT는 이렇게 관리해요</b>
       <ol id="ptFlow">
-        <li><div class="pf-media"><video src="media/pt-check.mp4?v=1" poster="img/pt-check.jpg?v=1" muted loop playsinline preload="none" aria-label="첫 수업 검사 장면: 선생님이 앉은 자세와 어깨를 살피고, 다리 움직임을 직접 확인하는 모습"></video><span class="pf-tag">체형·움직임부터 확인</span></div><strong>첫 수업 검사</strong>건강 설문, 혈압, 인바디, 움직임 검사로 지금 몸 상태부터 확인해요.</li>
-        <li><div class="pf-media"><video src="media/pt-coach.mp4?v=1" poster="img/pt-coach.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 선생님이 옆에서 등과 어깨를 손으로 잡아 주며 로우 동작 자세를 잡아 주는 모습"></video><span class="pf-tag">1:1로 붙어서 자세 잡기</span></div><strong>매 수업 일지</strong>운동과 무게, 영상을 남겨 다음 수업이 이어지게 해요.</li>
-        <li><div class="pf-media"><video src="media/pt-barbell.mp4?v=1" poster="img/pt-barbell.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 선생님이 무릎을 꿇고 옆에 붙어 회원님의 바벨 동작 자세를 짚어 주는 모습"></video><span class="pf-tag">처음 동작은 바로 옆에서</span></div><strong>바로 옆에서 밀착 지도</strong>처음 하는 동작은 선생님이 낮은 자세로 옆에 붙어 등과 팔 위치를 짚어 드려요.</li>
-        <li><div class="pf-media"><video src="media/pt-stretch.mp4?v=1" poster="img/pt-stretch.jpg?v=1" muted loop playsinline preload="none" aria-label="스트레칭 장면: 선생님이 옆에서 지켜보며 등 스트레칭을 함께하는 모습"></video><span class="pf-tag">배운 스트레칭은 집에서도</span></div><strong>수업 없는 날</strong>개인운동, 스트레칭, 식단을 앱으로 챙기고 선생님이 확인해요.</li>
-        <li><div class="pf-media"><video src="media/pt-fix.mp4?v=1" poster="img/pt-fix.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 선생님이 옆에서 스쿼트를 같이 하며 자세를 바로 알려 주는 모습"></video><span class="pf-tag">같이 해 보며 바로 교정</span></div><strong>중간 점검</strong>수업이 잘 맞는지 중간에 여쭤보고, 아쉬운 점은 바로 고쳐요.</li>
-        <li><div class="pf-media"><video src="media/pt-golf.mp4?v=1" poster="img/pt-golf.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 최하은 선생님이 회원님 뒤에서 골프 스윙 자세를 잡아 주고, 회원님이 스윙을 연습하는 모습"></video><span class="pf-tag">최하은 선생님과 골프 스윙</span></div><strong>즐기는 운동까지</strong>골프처럼 즐기시는 운동이 있다면, 스윙 자세도 몸부터 같이 맞춰 드려요.</li>
-        <li><div class="pf-media"><video src="media/pt-fist.mp4?v=1" poster="img/pt-fist.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 황창원 선생님이 스쿼트를 마친 회원님과 주먹 인사를 하고 엄지를 들어 보이는 모습"></video><span class="pf-tag">황창원 선생님과 주먹 인사</span></div><strong>해낸 날엔 함께 기뻐해요</strong>스쿼트를 해낸 날엔 주먹 인사와 엄지 척. 작은 성공도 같이 기뻐해요.</li>
-        <li><div class="pf-media"><video src="media/pt-cheer.mp4?v=1" poster="img/pt-cheer.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 어르신 회원님이 의자에서 혼자 일어나시자 최하은 선생님이 박수로 응원하는 모습"></video><span class="pf-tag">최하은 선생님의 응원 박수</span></div><strong>나이에 맞춰 천천히</strong>어르신은 의자에서 일어나기처럼 생활에 꼭 필요한 동작부터 천천히. 해내시면 박수로 응원해요.</li>
+        <li><div class="pf-media"><video src="media/pt-check.mp4?v=1" poster="img/pt-check.jpg?v=1" muted loop playsinline preload="none" aria-label="첫 수업 검사 장면: 선생님이 앉은 자세와 어깨를 살피고, 다리 움직임을 직접 확인하는 모습"></video><span class="pf-tag">체형·움직임부터 확인</span></div><strong>첫 수업 검사</strong><i class="st"><i class="ph">건강 설문, 혈압, 인바디,</i> <i class="ph">움직임 검사로</i> <i class="ph">지금 몸 상태부터 확인해요.</i></i></li>
+        <li><div class="pf-media"><video src="media/pt-coach.mp4?v=1" poster="img/pt-coach.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 선생님이 옆에서 등과 어깨를 손으로 잡아 주며 로우 동작 자세를 잡아 주는 모습"></video><span class="pf-tag">1:1로 붙어서 자세 잡기</span></div><strong>매 수업 일지</strong><i class="st"><i class="ph">운동과 무게, 영상을 남겨</i> <i class="ph">다음 수업이 이어지게 해요.</i></i></li>
+        <li><div class="pf-media"><video src="media/pt-barbell.mp4?v=1" poster="img/pt-barbell.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 선생님이 무릎을 꿇고 옆에 붙어 회원님의 바벨 동작 자세를 짚어 주는 모습"></video><span class="pf-tag">처음 동작은 바로 옆에서</span></div><strong>바로 옆에서 밀착 지도</strong><i class="st"><i class="ph">처음 하는 동작은</i> <i class="ph">선생님이 낮은 자세로</i> <i class="ph">옆에 붙어 등과 팔 위치를</i> <i class="ph">짚어 드려요.</i></i></li>
+        <li><div class="pf-media"><video src="media/pt-stretch.mp4?v=1" poster="img/pt-stretch.jpg?v=1" muted loop playsinline preload="none" aria-label="스트레칭 장면: 선생님이 옆에서 지켜보며 등 스트레칭을 함께하는 모습"></video><span class="pf-tag">배운 스트레칭은 집에서도</span></div><strong>수업 없는 날</strong><i class="st"><i class="ph">개인운동, 스트레칭, 식단을</i> <i class="ph">앱으로 챙기고</i> <i class="ph">선생님이 확인해요.</i></i></li>
+        <li><div class="pf-media"><video src="media/pt-fix.mp4?v=1" poster="img/pt-fix.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 선생님이 옆에서 스쿼트를 같이 하며 자세를 바로 알려 주는 모습"></video><span class="pf-tag">같이 해 보며 바로 교정</span></div><strong>중간 점검</strong><i class="st"><i class="ph">수업이 잘 맞는지</i> <i class="ph">중간에 여쭤보고,</i> <i class="ph">아쉬운 점은 바로 고쳐요.</i></i></li>
+        <li><div class="pf-media"><video src="media/pt-golf.mp4?v=1" poster="img/pt-golf.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 최하은 선생님이 회원님 뒤에서 골프 스윙 자세를 잡아 주고, 회원님이 스윙을 연습하는 모습"></video><span class="pf-tag">최하은 선생님과 골프 스윙</span></div><strong>즐기는 운동까지</strong><i class="st"><i class="ph">골프처럼 즐기시는</i> <i class="ph">운동이 있다면,</i> <i class="ph">스윙 자세도 몸부터</i> <i class="ph">같이 맞춰 드려요.</i></i></li>
+        <li><div class="pf-media"><video src="media/pt-fist.mp4?v=1" poster="img/pt-fist.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 황창원 선생님이 스쿼트를 마친 회원님과 주먹 인사를 하고 엄지를 들어 보이는 모습"></video><span class="pf-tag">황창원 선생님과 주먹 인사</span></div><strong>해낸 날엔 함께 기뻐해요</strong><i class="st"><i class="ph">스쿼트를 해낸 날엔</i> <i class="ph">주먹 인사와 엄지 척.</i></i> <i class="st"><i class="ph">작은 성공도</i> <i class="ph">같이 기뻐해요.</i></i></li>
+        <li><div class="pf-media"><video src="media/pt-cheer.mp4?v=1" poster="img/pt-cheer.jpg?v=1" muted loop playsinline preload="none" aria-label="수업 장면: 어르신 회원님이 의자에서 혼자 일어나시자 최하은 선생님이 박수로 응원하는 모습"></video><span class="pf-tag">최하은 선생님의 응원 박수</span></div><strong>나이에 맞춰 천천히</strong><i class="st"><i class="ph">어르신은</i> <i class="ph">의자에서 일어나기처럼</i> <i class="ph">생활에 꼭 필요한</i> <i class="ph">동작부터 천천히.</i></i> <i class="st"><i class="ph">해내시면</i> <i class="ph">박수로 응원해요.</i></i></li>
       </ol>
     </div>
     <p class="app-note">앱 화면은 이해를 돕기 위한 예시예요.</p>
@@ -908,7 +913,7 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
     <div class="reveal">
       <span class="label">MEMBER STORIES</span>
       <h2>먼저 시작한 분들의 이야기.</h2>
-      <p class="lead">운동이 낯설었던 순간부터 일상에 작은 변화가 생기기까지. 먼저 시작한 회원님들의 경험에서 나와 닮은 이야기를 만나보세요.</p>
+      <p class="lead"><i class="st"><i class="ph">운동이 낯설었던 순간부터</i> <i class="ph">일상에 작은 변화가 생기기까지.</i></i> <i class="st"><i class="ph">먼저 시작한 회원님들의 경험에서</i> <i class="ph">나와 닮은 이야기를 만나보세요.</i></i></p>
     </div>
     <div class="kw reveal">
       <span><b>3,029</b>네이버 리뷰</span><span><b>2,003</b>친절해요</span><span><b>1,867</b>시설이 깔끔해요</span><span><b>1,689</b>기구가 다양해요</span><span><b>1,317</b>공간이 넓어요</span><span><b>688</b>자세를 꼼꼼히 봐주세요</span>
@@ -940,13 +945,13 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
   <div class="wrap">
     <div class="reveal">
       <span class="label">질문창고</span>
-      <h2>피티가 처음인 분들을 위한<br>질문창고</h2>
+      <h2><i class="ph">피티가 처음인</i> <i class="ph">분들을 위한</i><br>질문창고</h2>
     </div>
     <div class="qna-grid">
       <aside class="qna-side reveal">
         <div class="box">
           <h3 style="font-size:20px;font-weight:700;letter-spacing:-.02em">상담 전에, 마음이 먼저 가벼워지길.</h3>
-          <p>여기 있는 질문은 전부 실제로 받았던 질문이에요. 부끄러워서 못 물어봤던 것까지 대신 적어두었습니다. 읽다가 더 궁금한 게 생기면 그게 바로 상담 때 물어보실 질문이에요.</p>
+          <p><i class="st"><i class="ph">여기 있는 질문은</i> <i class="ph">전부 실제로 받았던 질문이에요.</i></i> <i class="st"><i class="ph">부끄러워서 못 물어봤던 것까지</i> <i class="ph">대신 적어두었습니다.</i></i> <i class="st"><i class="ph">읽다가 더 궁금한 게 생기면</i> <i class="ph">그게 바로 상담 때</i> <i class="ph">물어보실 질문이에요.</i></i></p>
           <div class="sig">조건웅 드림<small>베네피트니스 대표</small></div>
         </div>
       </aside>
@@ -955,22 +960,22 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
         <details class="reveal">
           <summary><span class="q">Q1</span>운동을 한 번도 안 해봐서 걱정돼요</summary>
           <div class="a">
-<p>기구 이름도, 운동 순서도 미리 공부해 오실 필요 없어요. <b>“오늘 처음 왔어요”</b>라고 말씀해 주세요.</p>
-<p>공간부터 익히고 싶다면 일일권으로 하루 이용해 보세요. 선생님과 기구 쓰는 법을 익히고 싶다면 입문 수업인 밀착PT 4회도 있어요.</p>
+<p><i class="st"><i class="ph">기구 이름도, 운동 순서도</i> <i class="ph">미리 공부해 오실 필요 없어요.</i></i> <i class="st"><i class="ph"><b>“오늘 처음 왔어요”</b>라고</i> <i class="ph">말씀해 주세요.</i></i></p>
+<p><i class="st"><i class="ph">공간부터 익히고 싶다면</i> <i class="ph">일일권으로 하루 이용해 보세요.</i></i> <i class="st"><i class="ph">선생님과 기구 쓰는 법을</i> <i class="ph">익히고 싶다면</i> <i class="ph">입문 수업인 밀착PT 4회도 있어요.</i></i></p>
 </div>
         </details>
         <details class="reveal">
           <summary><span class="q">Q2</span>너무 힘들게 시키는 거 아니에요?</summary>
           <div class="a">
-<p><b>아니요.</b> 흥미가 생길 만한 강도에서 시작해, 몸이 익숙해지는 만큼 천천히 올려요.</p>
-<p>선생님은 수업 내내 회원님의 표정과 컨디션을 보며 프로그램을 고쳐요. 10살 어린이부터 80대 어르신까지 PT를 받고 계세요.</p>
+<p><b>아니요.</b> <i class="st"><i class="ph">흥미가 생길 만한 강도에서 시작해,</i> <i class="ph">몸이 익숙해지는 만큼</i> <i class="ph">천천히 올려요.</i></i></p>
+<p><i class="st"><i class="ph">선생님은 수업 내내</i> <i class="ph">회원님의 표정과 컨디션을 보며</i> <i class="ph">프로그램을 고쳐요.</i></i> <i class="st"><i class="ph">10살 어린이부터 80대 어르신까지</i> <i class="ph">PT를 받고 계세요.</i></i></p>
 <p><a href="https://blog.naver.com/bbka222/222965164400" target="_blank" rel="noopener">60대 어머님의 PT 일기 보러가기 →</a></p>
 </div>
         </details>
         <details class="reveal">
           <summary><span class="q">Q3</span>헬스장은 어떤 기준으로 골라야 해요?</summary>
           <div class="a">
-<p>가격보다 먼저, <b>내가 계속 올 수 있는 곳인지</b> 보세요. 운동은 의지보다 환경이 좌우해요.</p>
+<p><i class="st"><i class="ph">가격보다 먼저,</i> <i class="ph"><b>내가 계속 올 수 있는 곳인지</b> 보세요.</i></i> <i class="st"><i class="ph">운동은 의지보다</i> <i class="ph">환경이 좌우해요.</i></i></p>
 <ul>
 <li>시선이 부담스럽지 않게 공간이 나뉘어 있는지</li>
 <li>붐비는 시간에도 기구를 기다리지 않는지</li>
@@ -983,48 +988,48 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
         <details class="reveal">
           <summary><span class="q">Q4</span>한 번 수업은 얼마나 걸려요?</summary>
           <div class="a">
-<p>보통 <b>50분 전후</b>예요. 첫 수업은 상담과 인바디·체력 평가가 있어 조금 더 걸려요.</p>
-<p>처음엔 <b>주 2~3회, 격일</b>을 권해요. 시간은 평일 06~24시, 주말·공휴일 10~19시 안에서 선생님과 맞춰요.</p>
+<p><i class="st"><i class="ph">보통 <b>50분 전후</b>예요.</i></i> <i class="st"><i class="ph">첫 수업은 상담과</i> <i class="ph">인바디·체력 평가가 있어</i> <i class="ph">조금 더 걸려요.</i></i></p>
+<p><i class="st"><i class="ph">처음엔 <b>주 2~3회, 격일</b>을 권해요.</i></i> <i class="st"><i class="ph">시간은 평일 06~24시,</i> <i class="ph">주말·공휴일 10~19시 안에서</i> <i class="ph">선생님과 맞춰요.</i></i></p>
 </div>
         </details>
         <details class="reveal">
           <summary><span class="q">Q5</span>처음 시작하면 몇 회가 적당해요?</summary>
           <div class="a">
-<p>기구 사용법을 먼저 익히고 싶다면 <b>밀착PT 4회</b>로 시작해 보세요. 더 꾸준히 배우고 싶을 때는 아래 정규 PT 과정을 참고해 주세요.</p>
+<p><i class="st"><i class="ph">기구 사용법을 먼저 익히고 싶다면</i> <i class="ph"><b>밀착PT 4회</b>로 시작해 보세요.</i></i> <i class="st"><i class="ph">더 꾸준히 배우고 싶을 때는</i> <i class="ph">아래 정규 PT 과정을</i> <i class="ph">참고해 주세요.</i></i></p>
 <div class="stage">
 <div><b>10회 · 익히는 단계</b>기구 사용법과 운동 이름·순서를 익혀요.</div>
 <div><b>20회 · 다지는 단계</b>배운 운동을 복습하며 근력을 키워요.</div>
 <div><b>30회 · 변하는 단계</b>부족한 부위를 채우며 몸이 달라지기 시작해요.</div>
 </div>
-<p>보통 <b>3개월쯤</b> 지나면 변화가 눈에 보여요. 10회는 이용 기간을 두 달로 넉넉하게 드려요.</p>
+<p><i class="st"><i class="ph">보통 <b>3개월쯤</b> 지나면</i> <i class="ph">변화가 눈에 보여요.</i></i> <i class="st"><i class="ph">10회는 이용 기간을</i> <i class="ph">두 달로 넉넉하게 드려요.</i></i></p>
 </div>
         </details>
         <details class="reveal">
           <summary><span class="q">Q6</span>복장은 어떻게 해야 하나요?</summary>
           <div class="a">
-<p><b>PT 회원은 센터 운동복(반팔·반바지, M·L·XL)이 무료</b>예요. 그 외에는 한 달 5,000~10,000원 정도로 빌릴 수 있어요.</p>
-<p>편한 개인 운동복으로 오셔도 돼요. 내가 편한 쪽이 정답이에요.</p>
+<p><i class="st"><i class="ph"><b>PT 회원은 센터 운동복(반팔·반바지, M·L·XL)이 무료</b>예요.</i></i> <i class="st"><i class="ph">그 외에는 한 달</i> <i class="ph">5,000~10,000원 정도로</i> <i class="ph">빌릴 수 있어요.</i></i></p>
+<p><i class="st"><i class="ph">편한 개인 운동복으로</i> <i class="ph">오셔도 돼요.</i></i> <i class="st"><i class="ph">내가 편한 쪽이 정답이에요.</i></i></p>
 </div>
         </details>
         <details class="reveal">
           <summary><span class="q">Q7</span>남들이 쳐다볼까 봐 부끄러워요</summary>
           <div class="a">
-<p>그래서 공간을 나눴어요. 통으로 트인 곳이 아니라 <b>10개 구획</b>이라 각자 자리에서 조용히 운동해요. 스트레칭존도 파티션으로 가려져 있어요.</p>
-<p>가볍게 몸을 풀면서 어떤 기구가 어디에 있는지 천천히 살펴보세요. 첫날부터 여러 가지를 하실 필요는 없어요.</p>
+<p><i class="st"><i class="ph">그래서 공간을 나눴어요.</i></i> <i class="st"><i class="ph">통으로 트인 곳이 아니라</i> <i class="ph"><b>10개 구획</b>이라</i> <i class="ph">각자 자리에서 조용히 운동해요.</i></i> <i class="st"><i class="ph">스트레칭존도</i> <i class="ph">파티션으로 가려져 있어요.</i></i></p>
+<p><i class="st"><i class="ph">가볍게 몸을 풀면서</i> <i class="ph">어떤 기구가 어디에 있는지</i> <i class="ph">천천히 살펴보세요.</i></i> <i class="st"><i class="ph">첫날부터 여러 가지를</i> <i class="ph">하실 필요는 없어요.</i></i></p>
 <img src="img/zones_10.jpg?v=3" alt="10개의 구획으로 분리된 공간" loading="lazy" decoding="async">
 </div>
         </details>
         <details class="reveal">
           <summary><span class="q">Q8</span>저 진짜 몸치라 민폐일 것 같아요</summary>
           <div class="a">
-<p><b>PT에는 민폐가 없어요.</b> 1:1 수업이라 잘 못 따라오시면 설명과 강도를 바꾸는 게 선생님 몫이에요.</p>
-<p>PT 회원 대부분이 처음엔 서툴러요. 어르신, 어린이, 몸이 불편하신 분도 모두 PT를 받으세요.</p>
+<p><i class="st"><i class="ph"><b>PT에는 민폐가 없어요.</b></i></i> <i class="st"><i class="ph">1:1 수업이라</i> <i class="ph">잘 못 따라오시면</i> <i class="ph">설명과 강도를 바꾸는 게</i> <i class="ph">선생님 몫이에요.</i></i></p>
+<p><i class="st"><i class="ph">PT 회원 대부분이</i> <i class="ph">처음엔 서툴러요.</i></i> <i class="st"><i class="ph">어르신, 어린이,</i> <i class="ph">몸이 불편하신 분도</i> <i class="ph">모두 PT를 받으세요.</i></i></p>
 </div>
         </details>
         <details class="reveal">
           <summary><span class="q">Q9</span>저는 상황이 좀 특별해요</summary>
           <div class="a">
-<p>첫 수업에서 건강 설문, 혈압·인바디, 움직임 검사(FMS), 체력 평가를 먼저 하고 그 결과로 수업을 짜요.</p>
+<p><i class="st"><i class="ph">첫 수업에서 건강 설문,</i> <i class="ph">혈압·인바디, 움직임 검사(FMS),</i> <i class="ph">체력 평가를 먼저 하고</i> <i class="ph">그 결과로 수업을 짜요.</i></i></p>
 <ul>
 <li><b>통증·재활</b> 치료사 면허를 가진 선생님이 통증관리룸에서 원인부터 살펴요.</li>
 <li><b>중장년·시니어</b> 그날 몸 상태에 맞춰 강도를 정해요.</li>
@@ -1037,15 +1042,15 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
         <details class="reveal">
           <summary><span class="q">Q10</span>바디프로필은 어떻게 준비해요?</summary>
           <div class="a">
-<p>나이, 체중, 경험과 상관없이 <b>방향만 잘 잡으면 누구나 가능</b>해요. 40대 후반에 운동을 처음 시작해 촬영까지 가신 분도 계세요.</p>
-<p>센터 안에 태닝존과 포징룸이 있어 준비를 한곳에서 끝낼 수 있어요.</p>
+<p><i class="st"><i class="ph">나이, 체중, 경험과 상관없이</i> <i class="ph"><b>방향만 잘 잡으면 누구나 가능</b>해요.</i></i> <i class="st"><i class="ph">40대 후반에</i> <i class="ph">운동을 처음 시작해</i> <i class="ph">촬영까지 가신 분도 계세요.</i></i></p>
+<p><i class="st"><i class="ph">센터 안에</i> <i class="ph">태닝존과 포징룸이 있어</i> <i class="ph">준비를 한곳에서</i> <i class="ph">끝낼 수 있어요.</i></i></p>
 <p><a href="https://blog.naver.com/bbka222/222984491204" target="_blank" rel="noopener">바디프로필 준비 과정 자세히 보기 →</a></p>
 </div>
         </details>
         <details class="reveal">
           <summary><span class="q">Q11</span>PT와 헬스 가격은 어떻게 돼요?</summary>
           <div class="a">
-<p>가격은 매달 이벤트에 따라 달라서 <b>네이버 플레이스 최신 가격표</b>로 안내해요. 학생은 회원권 상시 할인, PT 등록 시 개인락커·운동복은 무료예요.</p>
+<p><i class="st"><i class="ph">가격은 매달 이벤트에 따라 달라서</i> <i class="ph"><b>네이버 플레이스 최신 가격표</b>로</i> <i class="ph">안내해요.</i></i> <i class="st"><i class="ph">학생은 회원권 상시 할인,</i> <i class="ph">PT 등록 시</i> <i class="ph">개인락커·운동복은 무료예요.</i></i></p>
 <p>기구 사용법을 배우고 싶다면 3·6·10·12개월 회원권에 11만 원을 추가하면 밀착PT 4회를 받을 수 있어요.</p>
 <p><a href="https://m.place.naver.com/place/1461166195/home" target="_blank" rel="noopener">네이버 플레이스에서 가격표 보기 →</a></p>
 </div>
@@ -1059,14 +1064,14 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
 <li><b>③ 첫 수업</b> Before 사진, 상담, 영양 코칭, 인바디·체력 평가</li>
 <li><b>④ 운동 시작</b></li>
 </ul>
-<p>원하는 선생님이 있다면 미리 연락해 일정을 맞춰 두세요.</p>
+<p><i class="st"><i class="ph">원하는 선생님이 있다면</i> <i class="ph">미리 연락해</i> <i class="ph">일정을 맞춰 두세요.</i></i></p>
 <img src="img/pt_process.jpg" alt="PT 진행 순서" loading="lazy" decoding="async">
 </div>
         </details>
         <details class="reveal">
           <summary><span class="q">Q13</span>주차는 어떻게 하나요?</summary>
           <div class="a">
-<p>에드가프라자 1차 <b>지하 1·2층 종일 무료</b>예요. 건물 앞 무료 공영주차장도 있고, 엘리베이터 4대로 7층까지 바로 올라오세요.</p>
+<p><i class="st"><i class="ph">에드가프라자 1차</i> <i class="ph"><b>지하 1·2층 종일 무료</b>예요.</i></i> <i class="st"><i class="ph">건물 앞 무료 공영주차장도 있고,</i> <i class="ph">엘리베이터 4대로</i> <i class="ph">7층까지 바로 올라오세요.</i></i></p>
 <img src="img/parking.jpg" alt="넓은 지하 주차장" loading="lazy" decoding="async">
 </div>
         </details>
@@ -1081,9 +1086,9 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
     <div class="first-visit">
       <div class="first-copy">
         <h2>PT 없이 먼저<br>운동해 봐도 될까요?</h2>
-        <p>그럼요. 센터가 나와 맞는지 궁금하다면 <strong>일일권</strong>으로 하루 이용해 보세요. 라운지에서 책을 읽다가 마음이 내킬 때 운동을 시작해도 좋아요.</p>
+        <p><i class="st"><i class="ph">그럼요.</i> <i class="ph">센터가 나와 맞는지 궁금하다면</i> <i class="ph"><strong>일일권</strong>으로 하루 이용해 보세요.</i></i> <i class="st"><i class="ph">라운지에서 책을 읽다가</i> <i class="ph">마음이 내킬 때</i> <i class="ph">운동을 시작해도 좋아요.</i></i></p>
         <h3>기구 쓰는 법부터 배우고 싶다면</h3>
-        <p>의자 높이와 무게를 내 몸에 맞춰 보고, 다음에 혼자 왔을 때도 할 수 있도록 선생님과 한 동작씩 연습해요.</p>
+        <p><i class="st"><i class="ph">의자 높이와 무게를</i> <i class="ph">내 몸에 맞춰 보고,</i> <i class="ph">다음에 혼자 왔을 때도</i> <i class="ph">할 수 있도록</i> <i class="ph">선생님과 한 동작씩 연습해요.</i></i></p>
         <p class="first-terms"><strong>밀착PT 4회 · 11만 원 추가</strong><br>3·6·10·12개월 회원권에 추가할 수 있어요.</p>
       </div>
       <div class="first-pair">
@@ -1098,49 +1103,49 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
       <div class="feel-card reveal">
         <div class="mark">🌱</div>
         <h3><small>첫 PT가 고민이신 분</small>“수업이 끝나면 혼자서도 할 수 있을까요?”</h3>
-        <p>기구 앞에서 늘 헷갈리는 부분부터 알려 주세요. 선생님과 같이 해보고, 다음에 혼자 오셨을 때 어떤 순서로 운동하면 좋을지도 짚어 봐요.</p>
+        <p><i class="st"><i class="ph">기구 앞에서 늘 헷갈리는</i> <i class="ph">부분부터 알려 주세요.</i></i> <i class="st"><i class="ph">선생님과 같이 해보고,</i> <i class="ph">다음에 혼자 오셨을 때</i> <i class="ph">어떤 순서로 운동하면</i> <i class="ph">좋을지도 짚어 봐요.</i></i></p>
         <div class="ref"><b>헬스 입문 · 1:1 PT 20회 회원 후기</b>“이제는 혼자서도 부담없이 운동을 하게 되었습니다.”</div>
         <a href="#qna">질문창고에서 더 보기 →</a>
       </div>
       <div class="feel-card reveal">
         <div class="mark">🫧</div>
         <h3><small>다른 사람의 시선이 신경 쓰이는 분</small>“제가 가면 다들 쳐다볼 것 같아요.”</h3>
-        <p>넓은 공간 한가운데 서는 게 어색하다면 칸막이가 있는 스트레칭존부터 이용해 보세요. 웨이트 공간도 10개 구역으로 나눠 시선이 덜 마주치도록 했어요.</p>
+        <p><i class="st"><i class="ph">넓은 공간 한가운데</i> <i class="ph">서는 게 어색하다면</i> <i class="ph">칸막이가 있는</i> <i class="ph">스트레칭존부터</i> <i class="ph">이용해 보세요.</i></i> <i class="st"><i class="ph">웨이트 공간도</i> <i class="ph">10개 구역으로 나눠</i> <i class="ph">시선이 덜 마주치도록 했어요.</i></i></p>
         <div class="ref"><b>실제 회원 이야기</b>“구역별로 구분되어 있어 초보자인 사람도 운동할 때 편합니다.”</div>
         <a href="img/zones_10.jpg?v=3" onclick="lb('img/zones_10.jpg?v=3');return false;">구획별 공간 보기 →</a>
       </div>
       <div class="feel-card reveal">
         <div class="mark">🍂</div>
         <h3><small>나이가 많아 망설여지는 분</small>“이 나이에 시작해도 될까요?”</h3>
-        <p>60대 어머님이 3년째 스쿼트를 하고 계시고, 80대 어르신도 PT를 받으세요. 무거운 걸 들 필요도, 젊은 사람처럼 할 필요도 없어요. 지금 몸에 맞는 강도에서 시작해, 어제보다 조금 편한 몸을 만드는 게 전부예요.</p>
+        <p><i class="st"><i class="ph">60대 어머님이</i> <i class="ph">3년째 스쿼트를 하고 계시고,</i> <i class="ph">80대 어르신도 PT를 받으세요.</i></i> <i class="st"><i class="ph">무거운 걸 들 필요도,</i> <i class="ph">젊은 사람처럼</i> <i class="ph">할 필요도 없어요.</i></i> <i class="st"><i class="ph">지금 몸에 맞는</i> <i class="ph">강도에서 시작해,</i> <i class="ph">어제보다 조금 편한</i> <i class="ph">몸을 만드는 게 전부예요.</i></i></p>
         <div class="ref"><b>실제 회원 이야기</b>“건강이 최고의 자산! 나이들수록 더 절실히 느껴요. 앞으로도 꾸준하게 운동할게요.”</div>
         <a href="https://blog.naver.com/bbka222/222965164400" target="_blank" rel="noopener">60대 어머님의 PT 일기 →</a>
       </div>
       <div class="feel-card reveal">
         <div class="mark">🌤️</div>
         <h3><small>운동을 한 번도 해본 적 없는 분</small>“아령 한 번 안 들어봤는데요.”</h3>
-        <p>처음부터 이름을 외워 오실 필요는 없어요. 아령은 어떻게 잡는지, 내게 맞는 무게는 어느 정도인지부터 같이 찾아봐요.</p>
+        <p><i class="st"><i class="ph">처음부터 이름을</i> <i class="ph">외워 오실 필요는 없어요.</i></i> <i class="st"><i class="ph">아령은 어떻게 잡는지,</i> <i class="ph">내게 맞는 무게는</i> <i class="ph">어느 정도인지부터</i> <i class="ph">같이 찾아봐요.</i></i></p>
         <div class="ref"><b>실제 회원 이야기</b>“한 번도 안 해봐서 걱정했는데, 하나하나 이해하기 쉽게 알려주셔서 편하게 배웠어요.”</div>
         <a href="https://m.blog.naver.com/benefit1127/224083891629" target="_blank" rel="noopener">첫 수업은 어떻게 진행되나요 →</a>
       </div>
       <div class="feel-card reveal">
         <div class="mark">🫶</div>
         <h3><small>소심해서 PT가 어려운 분</small>“제가 못 따라가면 민폐일 것 같아요.”</h3>
-        <p>한 번에 이해하기 어려우면 다른 방법으로 설명해 드릴게요. “한 번만 더 보여 주세요”라고 편하게 말씀해 주세요. 회원님 속도에 맞추는 게 선생님 일이니까요.</p>
+        <p><i class="st"><i class="ph">한 번에 이해하기 어려우면</i> <i class="ph">다른 방법으로</i> <i class="ph">설명해 드릴게요.</i></i> <i class="st"><i class="ph">“한 번만 더 보여 주세요”라고</i> <i class="ph">편하게 말씀해 주세요.</i></i> <i class="st"><i class="ph">회원님 속도에 맞추는 게</i> <i class="ph">선생님 일이니까요.</i></i></p>
         <div class="ref"><b>실제 회원 이야기</b>“처음이라 두렵고 떨렸는데, 즐겁게 받으며 운동에 취미를 붙이게 됐어요.”</div>
         <a href="#coaches">나와 맞는 선생님 찾기 →</a>
       </div>
       <div class="feel-card reveal">
         <div class="mark">🌙</div>
         <h3><small>아파서 운동이 두려운 분</small>“허리가 안 좋아서 운동은 무리예요.”</h3>
-        <p>그래서 통증관리룸이 있어요. 치료사 출신 선생님이 움직임을 먼저 살피고, 아픈 날은 그날 상태에 맞춰 강도를 낮춥니다. 운동은 통증을 키우는 게 아니라, 통증의 이유를 찾는 일이기도 해요.</p>
+        <p><i class="st"><i class="ph">그래서 통증관리룸이 있어요.</i></i> <i class="st"><i class="ph">치료사 출신 선생님이</i> <i class="ph">움직임을 먼저 살피고,</i> <i class="ph">아픈 날은 그날 상태에 맞춰</i> <i class="ph">강도를 낮춥니다.</i></i> <i class="st"><i class="ph">운동은 통증을</i> <i class="ph">키우는 게 아니라,</i> <i class="ph">통증의 이유를</i> <i class="ph">찾는 일이기도 해요.</i></i></p>
         <div class="ref"><b>실제 회원 이야기</b>“왜 통증이 생기는지 설명해주셔서 이해가 잘 됐고, 수업 받은 날 몸이 훨씬 편해졌어요.”</div>
         <a href="#coaches" onclick="goCoach('최하은');return false;">치료사 출신 선생님 보기 →</a>
       </div>
       <div class="feel-card wide reveal">
         <div style="flex:1">
           <h3>어떤 마음으로 오셔도 괜찮아요.</h3>
-          <p style="margin-top:10px">첫 상담은 등록을 권하는 자리가 아니라, 지금 상태를 함께 확인하는 자리예요. 일일권으로 하루 먼저 써보셔도 됩니다. 과도한 권유 없이, 궁금한 것만 편하게 물어보세요.</p>
+          <p style="margin-top:10px"><i class="st"><i class="ph">첫 상담은 등록을</i> <i class="ph">권하는 자리가 아니라,</i> <i class="ph">지금 상태를</i> <i class="ph">함께 확인하는 자리예요.</i></i> <i class="st"><i class="ph">일일권으로 하루</i> <i class="ph">먼저 써보셔도 됩니다.</i></i> <i class="st"><i class="ph">과도한 권유 없이,</i> <i class="ph">궁금한 것만</i> <i class="ph">편하게 물어보세요.</i></i></p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn warm" href="https://m.booking.naver.com/booking/6/bizes/563071/items/4032576" target="_blank" rel="noopener">편하게 상담 예약</a><a class="btn soft" href="#qna">질문창고 먼저 보기</a></div>
       </div>
@@ -1155,19 +1160,19 @@ footer.ft .logo small{color:rgba(255,255,255,.5)}
     <div class="center reveal">
       <span class="label">PRICE · BOOKING</span>
       <h2>회원권 &amp; PT 가격과<br>상담 안내</h2>
-      <p class="lead">회원권 가격은 매달 이벤트에 따라 달라져서, 가장 정확한 가격은 네이버 플레이스에서 바로 보여드려요. 상담은 등록을 권하는 자리가 아니라 지금 상태를 함께 확인하는 자리예요.</p>
+      <p class="lead"><i class="st"><i class="ph">회원권 가격은 매달</i> <i class="ph">이벤트에 따라 달라져서,</i> <i class="ph">가장 정확한 가격은</i> <i class="ph">네이버 플레이스에서</i> <i class="ph">바로 보여드려요.</i></i> <i class="st"><i class="ph">상담은 등록을 권하는 자리가 아니라</i> <i class="ph">지금 상태를 함께 확인하는 자리예요.</i></i></p>
     </div>
     <div class="price-grid">
       <div class="pcard reveal">
         <h3>헬스 회원권</h3>
-        <p>장기 개월수(6·10·12개월) 할인과 이달의 이벤트 가격, 일일권·운동복 가격을 네이버 플레이스 가격표에서 확인하세요.</p>
-        <p class="intro-fee"><strong>밀착PT 4회 · 11만 원 추가</strong><br>3·6·10·12개월 회원권을 선택하시면 기구 사용법과 자세를 배우는 입문 수업을 추가할 수 있어요.</p>
+        <p><i class="st"><i class="ph">장기 개월수(6·10·12개월)</i> <i class="ph">할인과 이달의 이벤트 가격,</i> <i class="ph">일일권·운동복 가격을</i> <i class="ph">네이버 플레이스 가격표에서</i> <i class="ph">확인하세요.</i></i></p>
+        <p class="intro-fee"><strong>밀착PT 4회 · 11만 원 추가</strong><br><i class="st"><i class="ph">3·6·10·12개월 회원권을</i> <i class="ph">선택하시면 기구 사용법과</i> <i class="ph">자세를 배우는 입문 수업을</i> <i class="ph">추가할 수 있어요.</i></i></p>
         <ul><li>학생 회원권 상시 할인</li><li>일일권으로 하루 먼저 써보기 가능</li><li>지역화폐 · 제로페이 결제</li><li>지하 1·2층 종일 무료 주차</li></ul>
         <div class="btns"><a class="btn ink" href="https://m.place.naver.com/place/1461166195/home" target="_blank" rel="noopener">회원권 가격표 보기</a><a class="btn line" href="https://m.booking.naver.com/booking/6/bizes/563071/items/4032580" target="_blank" rel="noopener">회원권 상담 예약</a></div>
       </div>
       <div class="pcard ink reveal">
         <h3>PT 상담 예약</h3>
-        <p>대표 · 마스터(치료사/선수 출신) · 일반(국가공인 트레이너) 중에서 고를 수 있어요. PT 등록 시 개인락커와 운동복은 무료예요.</p>
+        <p><i class="st"><i class="ph">대표 ·</i> <i class="ph">마스터(치료사/선수 출신) ·</i> <i class="ph">일반(국가공인 트레이너) 중에서</i> <i class="ph">고를 수 있어요.</i></i> <i class="st"><i class="ph">PT 등록 시</i> <i class="ph">개인락커와 운동복은 무료예요.</i></i></p>
         <ul><li>첫 수업: 건강 설문 · 혈압 · 인바디 · 움직임 검사 · 체력평가</li><li>수업 일지와 영상을 앱으로 기록</li><li>1:1 / 2:1, 여성 선생님 선택 가능</li></ul>
         <div class="btns"><a class="btn warm" href="https://m.booking.naver.com/booking/6/bizes/563071/items/4032576" target="_blank" rel="noopener">PT 상담 예약하기</a><a class="btn soft" href="http://talk.naver.com/w4gj55" target="_blank" rel="noopener">네이버 톡톡 문의</a></div>
       </div>
