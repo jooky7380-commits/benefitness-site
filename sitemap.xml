@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://benefitness.co.kr/</loc><lastmod>2026-12-27T09:21:31Z</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://benefitness.co.kr/</loc><lastmod>2026-12-27T09:44:23Z</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://benefitness.co.kr/recruit.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://benefitness.co.kr/pt-pain.html</loc><lastmod>2026-12-27T09:44:23Z</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://benefitness.co.kr/pt-senior.html</loc><lastmod>2026-12-27T09:44:23Z</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://benefitness.co.kr/pt-women.html</loc><lastmod>2026-12-27T09:44:23Z</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
