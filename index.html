@@ -408,7 +408,7 @@ body.zs-lock{overflow:hidden}
 .fac-video{max-width:960px;margin:32px auto 28px}
 .fac-video video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#111;object-fit:cover;box-shadow:0 10px 30px rgba(29,29,31,.10)}
 .fac-video-cap{margin:10px 0 0;text-align:center;font-size:13px;color:var(--ink3);line-height:1.5}
-/* 첫 방문 안내창: 12월 이벤트 · 밀착피티 (2026-12-12) */
+/* 첫 방문 안내창: 1월 이벤트 · 밀착피티 (2027-01-01) */
 #evp{position:fixed;inset:0;z-index:95;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(20,18,16,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 #evp[hidden]{display:none}
 .evp-panel{position:relative;width:100%;max-width:400px;max-height:calc(100dvh - 32px);display:flex;flex-direction:column;background:var(--bg);border-radius:18px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.28);animation:evpIn .22s ease-out}
@@ -1324,10 +1324,10 @@ h2{text-wrap:balance}
 
 <div id="evp" role="dialog" aria-modal="true" aria-label="이달의 이벤트 안내" hidden>
   <div class="evp-panel">
-    <div class="evp-tabs" role="tablist"><button type="button" role="tab" class="on" data-i="0">12월 연말 이벤트</button><button type="button" role="tab" data-i="1">초보자 밀착피티</button></div>
+    <div class="evp-tabs" role="tablist"><button type="button" role="tab" class="on" data-i="0">1월 새해 이벤트</button><button type="button" role="tab" data-i="1">초보자 밀착피티</button></div>
     <button class="evp-x" type="button" aria-label="닫기">×</button>
     <div class="evp-track" id="evpTrack">
-      <figure class="evp-slide"><img src="img/event-2026-12.jpg?v=1" width="900" height="1272" alt="12월 연말 이벤트. 12개월 원가 72만원에서 이벤트가 46만원, 10개월 원가 63만원에서 이벤트가 42만원, 6개월 원가 45만원에서 이벤트가 36만원. 6개월 이상 등록하면 운동복·락커 50% 할인." decoding="async"><a class="evp-cta" href="https://m.booking.naver.com/booking/6/bizes/563071/items/4032580" target="_blank" rel="noopener">회원권 상담 예약하기</a></figure>
+      <figure class="evp-slide"><img src="img/event-2027-01.jpg?v=1" width="1080" height="1350" alt="1월 새해 이벤트. 헬스 12개월 42만원, 10개월 38만원, 6개월 33만원. 6개월 이상 등록 후 네이버 리뷰 작성 시 운동복·락커 50% 할인." decoding="async"><a class="evp-cta" href="https://m.booking.naver.com/booking/6/bizes/563071/items/4032580" target="_blank" rel="noopener">회원권 상담 예약하기</a></figure>
       <figure class="evp-slide"><img src="img/milchak-pt.jpg?v=1" width="900" height="1350" alt="헬스가 처음이신 분을 위한 밀착피티. 3·6·10·12개월 회원권 가격에 11만원만 추가하면 입문 PT 4회. 정확한 기구 사용법, 맞춤형 영양 컨설팅, 운동 프로그램 설계, 체형별 운동 방법, 부상 위험을 줄이는 자세 교정, 운동 지속 관리." loading="lazy" decoding="async"><a class="evp-cta" href="https://m.booking.naver.com/booking/6/bizes/563071/items/4032576" target="_blank" rel="noopener">밀착피티 상담 예약하기</a></figure>
     </div>
     <div class="evp-dots" aria-hidden="true"><i class="on"></i><i></i></div>
@@ -1335,11 +1335,11 @@ h2{text-wrap:balance}
   </div>
 </div>
 <script>
-/* 첫 방문 안내창: 12월 연말 이벤트 + 밀착피티. 2026-12-31까지 표시, ?evp=1 로 미리보기 */
+/* 첫 방문 안내창: 1월 새해 이벤트 + 밀착피티. 2027-01-31까지 표시, ?evp=1 로 미리보기 */
 (function(){
   var el=document.getElementById('evp'); if(!el) return;
   var q=new URLSearchParams(location.search), force=q.get('evp')==='1';
-  var END=Date.parse('2027-01-01T00:00:00+09:00');
+  var END=Date.parse('2027-02-01T00:00:00+09:00');
   function today(){ return new Date(Date.now()+9*3600e3).toISOString().slice(0,10); }
   var hid=null; try{ hid=localStorage.getItem('bf_evp_hide'); }catch(e){}
   if(!force && (Date.now()>=END || hid===today())) return;
